@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T08:43:32.495985+00:00",
+  "generated_at": "2026-12-11T09:58:42.554584+00:00",
   "missing_prices": [
     "ROG.SW"
   ],
   "missing_fundamentals": [],
   "duplicate_tickers": [],
-  "oldest_price_date": "2024-12-10",
-  "newest_price_date": "2026-12-10"
+  "oldest_price_date": "2024-12-11",
+  "newest_price_date": "2026-12-11"
 }
