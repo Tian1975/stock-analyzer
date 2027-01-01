@@ -67,7 +67,7 @@ stock-analyzer/
 
 ## Notes de manteniment
 
-- **`ROG.SW` (o qualsevol ticker puntual)**: si falla de forma aïllada, és
+- **`ROP.SW` (Roche, abans `ROG.SW`) o qualsevol ticker puntual**: si falla de forma aïllada, és
   normal (Yahoo Finance). Si falla sistemàticament diversos dies seguits,
   buscar un símbol alternatiu a `src/universe.py`.
 - **`success_rate_pct` < 90%**: el job de descàrrega falla expressament
