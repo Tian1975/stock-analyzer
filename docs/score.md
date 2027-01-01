@@ -42,6 +42,7 @@ vegades (ja queda reflectit a `confidence_pct`).
 - `risk_label`: "baix" / "moderat" / "alt" / "desconegut" — separat del score, mai barrejat
 - `confidence_pct`: % de mètriques disponibles (NO és una probabilitat real, és consens/completesa)
 - `explanation`: llista de frases generades per regles simples sobre valors reals
+- `peg_available`: `false` si Yahoo no dona el PEG; la valoració es calcula llavors només amb PER i Price/Book, i la PWA ho avisa a la fitxa
 - `rank_mid_term`: posició al rànquing (ordenat per `mid_term` per defecte)
 - `checklist`: 6 criteris deterministes (tendència, beneficis, qualitat, valoració, risc, no-sobrecompra), `passed`/`total`, i `semaforo` (verd ≥5/6, groc 3-4/6, vermell ≤2/6)
 - `what_changed`: llista de subscores que han canviat ≥3 punts respecte ahir (només canvis significatius)

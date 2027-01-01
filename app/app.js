@@ -131,6 +131,16 @@ function isStale(isoString) {
   return diffHours > 48; // més de 2 dies sense actualitzar-se
 }
 
+// Els textos del pipeline porten **negreta** en markdown.
+function boldToHtml(text) {
+  return text.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+}
+
+// Compatibilitat amb dades antigues on watch_list encara fos una llista de strings.
+function watchText(w) {
+  return typeof w === "string" ? w : w.text;
+}
+
 // ---------- Component: anell circular (SVG) ----------
 
 function renderRing(score, size = 44, strokeWidth = 4) {
@@ -182,7 +192,7 @@ function renderHome() {
   if (SCORES.universe_daily_summary && SCORES.universe_daily_summary.length > 0) {
     summarySection.hidden = false;
     summaryList.innerHTML = SCORES.universe_daily_summary
-      .map((line) => `<li>${line}</li>`)
+      .map((line) => `<li>${boldToHtml(line)}</li>`)
       .join("");
   } else {
     summarySection.hidden = true;
@@ -424,8 +434,7 @@ function renderWatchList(r) {
   if (!r.watch_list || r.watch_list.length === 0) return "";
   const items = r.watch_list
     .map((w) => {
-      // Compatibilitat amb dades antigues on watch_list encara fos una llista de strings.
-      const text = typeof w === "string" ? w : w.text;
+      const text = watchText(w);
       const urgency = typeof w === "string" ? null : w.urgency;
       const bar = urgency === null || urgency === undefined
         ? ""
@@ -515,7 +524,7 @@ function buildAISummary(r) {
   if (r.watch_list && r.watch_list.length > 0) {
     lines.push("");
     lines.push("Què podria fer trontollar la tesi:");
-    r.watch_list.forEach((w) => lines.push(`- ${w}`));
+    r.watch_list.forEach((w) => lines.push(`- ${watchText(w)}`));
   }
   lines.push("");
   lines.push("---");
@@ -607,6 +616,9 @@ function renderDetail(ticker) {
       `;
     })
     .join("");
+
+  // Dades antigues no porten peg_available: només avisem si és false.
+  document.getElementById("peg-note").hidden = r.peg_available !== false;
 
   document.getElementById("detail-risk").textContent = `Risc: ${r.risk_label}`;
   document.getElementById("detail-risk").className = `risk-chip risk-chip--${r.risk_label}`;

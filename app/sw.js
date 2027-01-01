@@ -2,7 +2,7 @@
 // IMPORTANT: data/scores.json mai es serveix des de cache aquí — es vol
 // sempre la versió més fresca (ja ho gestiona app.js amb cache: "no-store").
 
-const CACHE_NAME = "stock-analyzer-shell-v1";
+const CACHE_NAME = "stock-analyzer-shell-v2";
 const SHELL_FILES = ["./", "index.html", "styles.css", "app.js", "manifest.json"];
 
 self.addEventListener("install", (event) => {
@@ -30,9 +30,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Esquelet de l'app: cache-first amb fallback a xarxa
+  // Esquelet de l'app: xarxa primer, cache només si no hi ha connexió. Així
+  // les versions noves arriben sense haver de canviar CACHE_NAME cada cop.
   event.respondWith(
-    caches.match(event.request).then((cached) => cached || fetch(event.request))
+    fetch(event.request).catch(() => caches.match(event.request))
   );
 });
 

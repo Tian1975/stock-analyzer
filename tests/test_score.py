@@ -63,3 +63,15 @@ def test_la_versio_del_motor_queda_a_l_historial(tmp_path, monkeypatch):
     snapshots = list((tmp_path / "history").glob("*.json"))
     assert len(snapshots) == 1
     assert json.loads(snapshots[0].read_text())["score_version"] == score.SCORE_VERSION == "1.1.0"
+
+
+# --- "Beneficis creixent" en percentatge ---
+
+@pytest.mark.parametrize("growth, expected", [(0.219, "+21.9%"), (-0.05, "-5.0%"), (None, "—")])
+def test_beneficis_creixent_es_mostra_en_percentatge(growth, expected):
+    fundamentals = {"AAA": {"earnings_growth": growth}}
+    df = score.build_dataframe({"AAA": make_indicator(100.0, 0.5)}, fundamentals)
+    sub = score.compute_subscores(df)
+    checklist = score.build_checklist(sub.loc["AAA"], df.loc["AAA"])
+    item = [i for i in checklist["items"] if i["key"] == "earnings_growing"][0]
+    assert item["detail"] == expected

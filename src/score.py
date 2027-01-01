@@ -285,7 +285,7 @@ def build_checklist(row_sub: pd.Series, row_raw: pd.Series) -> dict:
 
     details = {
         "trend_intact": f"{row_sub.get('trend'):.0f}/100" if pd.notna(row_sub.get("trend")) else "—",
-        "earnings_growing": f"{earnings_growth:+.1f}%" if pd.notna(earnings_growth) else "—",
+        "earnings_growing": f"{earnings_growth * 100:+.1f}%" if pd.notna(earnings_growth) else "—",
         "valuation_attractive": f"{valuation:.0f}/100" if pd.notna(valuation) else "—",
         "quality_solid": f"{quality:.0f}/100" if pd.notna(quality) else "—",
         "risk_controlled": f"{risk:.0f}/100" if pd.notna(risk) else "—",
@@ -830,6 +830,7 @@ def main():
             },
             "risk_label": risk_label(row_sub),
             "confidence_pct": float(confidence.loc[ticker]),
+            "peg_available": bool(pd.notna(row_raw.get("peg_ratio"))),
             "trend_alignment": (
                 int(row_raw.get("trend_alignment"))
                 if pd.notna(row_raw.get("trend_alignment"))

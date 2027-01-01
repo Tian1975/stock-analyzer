@@ -468,6 +468,8 @@ body {
 .risk-chip--moderat { background: rgba(255,214,10,0.15); color: var(--amber); }
 .risk-chip--alt { background: rgba(255,65,54,0.15); color: var(--red); }
 .risk-chip--desconegut { background: var(--bg-elevated); color: var(--text-tertiary); }
+.peg-note { margin: 10px 0 0; font-size: 13px; line-height: 1.4; color: var(--amber); }
+.peg-note[hidden] { display: none !important; }
 .confidence-note { font-size: 11px; color: var(--text-tertiary); }
 
 .explanation-list {
