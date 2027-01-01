@@ -45,4 +45,7 @@ PWA_BASE_URL = "https://tian1975.github.io/stock-analyzer"
 # saber amb quin motor es va generar cada dia d'historial -- sense
 # aquesta marca, un canvi de fórmula futur invalidaria silenciosament
 # les comparacions "abans/despres" del Model 2.
-SCORE_VERSION = "1.0.0"
+#
+# 1.0.0  versió inicial (els snapshots sense "score_version" són d'aquesta)
+# 1.1.0  MACD comparat en % del preu, no en la moneda de cada acció
+SCORE_VERSION = "1.1.0"

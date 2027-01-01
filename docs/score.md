@@ -16,7 +16,7 @@ del dia (no llindars fixos com "PER < 15 = bo", que varien molt per sector).
 
 | Subscore | Mètriques | Normalització |
 |---|---|---|
-| Momentum | retorn 1m/3m/6m, MACD histograma, RSI (ideal zona 50-70) | percentil |
+| Momentum | retorn 1m/3m/6m, MACD histograma (en % del preu), RSI (ideal zona 50-70) | percentil |
 | Trend | alineació SMA20>SMA50>SMA200, distància a SMA200 | percentil |
 | Valuation | PER, PEG, Price/Book | percentil invers (més barat = millor) |
 | Quality | ROE, marge net, deute/equity | percentil (deute invers) |
@@ -52,6 +52,7 @@ vegades (ja queda reflectit a `confidence_pct`).
 
 ## Camp de sortida a nivell d'univers
 
+- `score_version`: versió del motor (`config.SCORE_VERSION`), desada també a cada snapshot. Els snapshots sense aquest camp són de la 1.0.0. No comparis scores de curt o mitjà termini entre versions: la 1.1.0 va canviar com es compara el MACD
 - `universe_daily_summary`: llista dels esdeveniments més rellevants del dia a tot l'univers (entrades al Top10, grans salts de rànquing, grans canvis de score) — un sol esdeveniment per ticker, els més significatius
 - `history_series`: fins a 30 punts per al gràfic (sparkline)
 - `days_in_top10`, `score_change_7d`, `score_change_30d`, `rank_change_7d`: evolució
