@@ -1,0 +1,6692 @@
+{
+ "1 mes": {
+  "senyals": {
+   "tecnic": {
+    "0.005": {
+     "n": 297,
+     "mitjana": -0.0014367635281273554,
+     "guanyats": 142,
+     "min": -0.005843237301850879,
+     "max": 0.0029697102455961684
+    },
+    "0.01": {
+     "n": 297,
+     "mitjana": -0.006436763528127355,
+     "guanyats": 129,
+     "min": -0.01084323730185088,
+     "max": -0.0020302897544038313
+    }
+   },
+   "momentum": {
+    "0.005": {
+     "n": 297,
+     "mitjana": -0.0011044583917852295,
+     "guanyats": 141,
+     "min": -0.0055046462707564366,
+     "max": 0.003295729487185978
+    },
+    "0.01": {
+     "n": 297,
+     "mitjana": -0.0061044583917852285,
+     "guanyats": 121,
+     "min": -0.010504646270756436,
+     "max": -0.0017042705128140212
+    }
+   },
+   "tendencia": {
+    "0.005": {
+     "n": 297,
+     "mitjana": 6.759091083781547e-05,
+     "guanyats": 147,
+     "min": -0.004742118018758807,
+     "max": 0.004877299840434437
+    },
+    "0.01": {
+     "n": 297,
+     "mitjana": -0.004932409089162183,
+     "guanyats": 128,
+     "min": -0.009742118018758805,
+     "max": -0.00012270015956556118
+    }
+   }
+  },
+  "periodes": [
+   {
+    "compra": "1997-08-25",
+    "venda": "1997-09-24",
+    "empreses": 50,
+    "top10": -0.005571144130982653,
+    "mitjana": 0.025548037535892854,
+    "tickers": [
+     "ORCL",
+     "CAT",
+     "IBM",
+     "CMCSA",
+     "INTC",
+     "ISP.MI",
+     "BP.L",
+     "AMD",
+     "JPM",
+     "CVX"
+    ]
+   },
+   {
+    "compra": "1997-09-24",
+    "venda": "1997-10-23",
+    "empreses": 51,
+    "top10": -0.004484837217567117,
+    "mitjana": -0.020607923942001255,
+    "tickers": [
+     "TXN",
+     "ADBE",
+     "ISP.MI",
+     "HD",
+     "COST",
+     "INTC",
+     "CVX",
+     "DHR",
+     "SIE.DE",
+     "CMCSA"
+    ]
+   },
+   {
+    "compra": "1997-10-23",
+    "venda": "1997-11-21",
+    "empreses": 51,
+    "top10": -0.007698124907097914,
+    "mitjana": 0.01096149636850591,
+    "tickers": [
+     "ISP.MI",
+     "CSCO",
+     "HD",
+     "CAT",
+     "CMCSA",
+     "VZ",
+     "WFC",
+     "JPM",
+     "IBM",
+     "NESN.SW"
+    ]
+   },
+   {
+    "compra": "1997-11-21",
+    "venda": "1997-12-23",
+    "empreses": 51,
+    "top10": -0.0401983973702385,
+    "mitjana": -0.04186525248715949,
+    "tickers": [
+     "QCOM",
+     "WFC",
+     "WMT",
+     "COST",
+     "VZ",
+     "CSCO",
+     "DIS",
+     "HD",
+     "PG",
+     "NEE"
+    ]
+   },
+   {
+    "compra": "1997-12-23",
+    "venda": "1998-01-26",
+    "empreses": 51,
+    "top10": 0.05495125407867427,
+    "mitjana": 0.04331112020119446,
+    "tickers": [
+     "CMCSA",
+     "ISP.MI",
+     "ALV.DE",
+     "NEE",
+     "DIS",
+     "VZ",
+     "DHR",
+     "NESN.SW",
+     "MRK",
+     "PG"
+    ]
+   },
+   {
+    "compra": "1998-01-26",
+    "venda": "1998-02-25",
+    "empreses": 51,
+    "top10": 0.09023862104334338,
+    "mitjana": 0.12276891114679789,
+    "tickers": [
+     "AZN.L",
+     "CMCSA",
+     "ALV.DE",
+     "MRK",
+     "HD",
+     "VZ",
+     "NESN.SW",
+     "ISP.MI",
+     "CSCO",
+     "NOVN.SW"
+    ]
+   },
+   {
+    "compra": "1998-02-25",
+    "venda": "1998-03-26",
+    "empreses": 51,
+    "top10": 0.007885397375502368,
+    "mitjana": 0.058407622980602196,
+    "tickers": [
+     "COST",
+     "MRK",
+     "WMT",
+     "ALV.DE",
+     "DIS",
+     "HD",
+     "CMCSA",
+     "DHR",
+     "WFC",
+     "AZN.L"
+    ]
+   },
+   {
+    "compra": "1998-03-26",
+    "venda": "1998-04-27",
+    "empreses": 52,
+    "top10": -0.013413934269170102,
+    "mitjana": -0.010411735604349574,
+    "tickers": [
+     "BRK-B",
+     "ISP.MI",
+     "AMZN",
+     "AAPL",
+     "NESN.SW",
+     "CSCO",
+     "VZ",
+     "COST",
+     "MSFT",
+     "INGA.AS"
+    ]
+   },
+   {
+    "compra": "1998-04-27",
+    "venda": "1998-05-27",
+    "empreses": 53,
+    "top10": -0.005620295721848745,
+    "mitjana": 0.011178555756430028,
+    "tickers": [
+     "DIS",
+     "AAPL",
+     "MSFT",
+     "CSCO",
+     "COST",
+     "ADBE",
+     "XOM",
+     "DTE.DE",
+     "PEP",
+     "BAC"
+    ]
+   },
+   {
+    "compra": "1998-05-27",
+    "venda": "1998-06-25",
+    "empreses": 53,
+    "top10": 0.05296751032718864,
+    "mitjana": 0.049414953214708734,
+    "tickers": [
+     "INGA.AS",
+     "DTE.DE",
+     "NESN.SW",
+     "MCD",
+     "ISP.MI",
+     "HD",
+     "WMT",
+     "BRK-B",
+     "CSCO",
+     "CMCSA"
+    ]
+   },
+   {
+    "compra": "1998-06-25",
+    "venda": "1998-07-27",
+    "empreses": 53,
+    "top10": 0.059415476636942355,
+    "mitjana": 0.01987238414395567,
+    "tickers": [
+     "AMZN",
+     "CSCO",
+     "MSFT",
+     "BRK-B",
+     "COST",
+     "HD",
+     "WMT",
+     "MCD",
+     "ABT",
+     "JPM"
+    ]
+   },
+   {
+    "compra": "1998-07-27",
+    "venda": "1998-08-25",
+    "empreses": 53,
+    "top10": -0.003705686172126632,
+    "mitjana": -0.05319089320757896,
+    "tickers": [
+     "AAPL",
+     "INGA.AS",
+     "CSCO",
+     "AMZN",
+     "DHR",
+     "MSFT",
+     "SIE.DE",
+     "ALV.DE",
+     "CMCSA",
+     "IBM"
+    ]
+   },
+   {
+    "compra": "1998-08-25",
+    "venda": "1998-09-24",
+    "empreses": 53,
+    "top10": -0.03382976443562276,
+    "mitjana": -0.05479983393009346,
+    "tickers": [
+     "AMZN",
+     "AAPL",
+     "WMT",
+     "CSCO",
+     "MSFT",
+     "CMCSA",
+     "IBM",
+     "ABT",
+     "MRK",
+     "JNJ"
+    ]
+   },
+   {
+    "compra": "1998-09-24",
+    "venda": "1998-10-23",
+    "empreses": 53,
+    "top10": -0.007385931287038694,
+    "mitjana": 0.04073999216927283,
+    "tickers": [
+     "DTE.DE",
+     "MRK",
+     "CMCSA",
+     "AMZN",
+     "MSFT",
+     "JNJ",
+     "NEE",
+     "HD",
+     "CSCO",
+     "ABT"
+    ]
+   },
+   {
+    "compra": "1998-10-23",
+    "venda": "1998-11-23",
+    "empreses": 53,
+    "top10": 0.20045903144466504,
+    "mitjana": 0.14802403052736401,
+    "tickers": [
+     "AMZN",
+     "CMCSA",
+     "IBM",
+     "ABT",
+     "JNJ",
+     "VZ",
+     "WMT",
+     "HD",
+     "INTC",
+     "MCD"
+    ]
+   },
+   {
+    "compra": "1998-11-23",
+    "venda": "1998-12-23",
+    "empreses": 53,
+    "top10": 0.1559371161908632,
+    "mitjana": 0.030517661716873548,
+    "tickers": [
+     "AMZN",
+     "INTC",
+     "TXN",
+     "CSCO",
+     "ORCL",
+     "HD",
+     "WMT",
+     "AMD",
+     "CMCSA",
+     "ABT"
+    ]
+   },
+   {
+    "compra": "1998-12-23",
+    "venda": "1999-01-26",
+    "empreses": 53,
+    "top10": 0.09391540713853772,
+    "mitjana": 0.01774939950616344,
+    "tickers": [
+     "AMZN",
+     "CSCO",
+     "ORCL",
+     "HD",
+     "CMCSA",
+     "IBM",
+     "MCD",
+     "TXN",
+     "MSFT",
+     "DHR"
+    ]
+   },
+   {
+    "compra": "1999-01-26",
+    "venda": "1999-02-25",
+    "empreses": 54,
+    "top10": -0.017275184194518057,
+    "mitjana": 0.01623338529192026,
+    "tickers": [
+     "ORCL",
+     "DTE.DE",
+     "MSFT",
+     "TXN",
+     "CMCSA",
+     "CSCO",
+     "ADBE",
+     "AZN.L",
+     "INTC",
+     "WMT"
+    ]
+   },
+   {
+    "compra": "1999-02-25",
+    "venda": "1999-03-26",
+    "empreses": 54,
+    "top10": 0.03986122773385918,
+    "mitjana": 0.0349207484493243,
+    "tickers": [
+     "CMCSA",
+     "TXN",
+     "DTE.DE",
+     "QCOM",
+     "COST",
+     "HD",
+     "NKE",
+     "MCD",
+     "MRK",
+     "ORCL"
+    ]
+   },
+   {
+    "compra": "1999-03-26",
+    "venda": "1999-04-27",
+    "empreses": 54,
+    "top10": 0.1798509778113269,
+    "mitjana": 0.10952544549752109,
+    "tickers": [
+     "QCOM",
+     "MSFT",
+     "ADBE",
+     "AMZN",
+     "COST",
+     "NKE",
+     "HSBA.L",
+     "RIO.L",
+     "PG",
+     "CSCO"
+    ]
+   },
+   {
+    "compra": "1999-04-27",
+    "venda": "1999-05-26",
+    "empreses": 54,
+    "top10": -0.059123267083896924,
+    "mitjana": -0.03744426390157754,
+    "tickers": [
+     "QCOM",
+     "AMZN",
+     "ADBE",
+     "IBM",
+     "NKE",
+     "RIO.L",
+     "DHR",
+     "TXN",
+     "CAT",
+     "HSBA.L"
+    ]
+   },
+   {
+    "compra": "1999-05-26",
+    "venda": "1999-06-25",
+    "empreses": 54,
+    "top10": 0.06628367842174265,
+    "mitjana": 0.032712600061652726,
+    "tickers": [
+     "ADBE",
+     "UNH",
+     "ENI.MI",
+     "SHEL.L",
+     "DTE.DE",
+     "IBM",
+     "BP.L",
+     "TMO",
+     "TXN",
+     "NKE"
+    ]
+   },
+   {
+    "compra": "1999-06-25",
+    "venda": "1999-07-27",
+    "empreses": 54,
+    "top10": 0.03402817335271657,
+    "mitjana": 0.019970632800450454,
+    "tickers": [
+     "QCOM",
+     "ADBE",
+     "TXN",
+     "ORCL",
+     "HSBA.L",
+     "CSCO",
+     "IBM",
+     "DTE.DE",
+     "MSFT",
+     "SHEL.L"
+    ]
+   },
+   {
+    "compra": "1999-07-27",
+    "venda": "1999-08-25",
+    "empreses": 54,
+    "top10": 0.056643064635693186,
+    "mitjana": 0.04616194415665266,
+    "tickers": [
+     "QCOM",
+     "SIE.DE",
+     "UNH",
+     "BA",
+     "VZ",
+     "JNJ",
+     "AAPL",
+     "SAP.DE",
+     "ADBE",
+     "CAT"
+    ]
+   },
+   {
+    "compra": "1999-08-25",
+    "venda": "1999-09-24",
+    "empreses": 54,
+    "top10": -0.029450273021026242,
+    "mitjana": -0.044059296028973634,
+    "tickers": [
+     "QCOM",
+     "ADBE",
+     "TXN",
+     "AAPL",
+     "INTC",
+     "SHEL.L",
+     "JNJ",
+     "SIE.DE",
+     "CSCO",
+     "LIN"
+    ]
+   },
+   {
+    "compra": "1999-09-24",
+    "venda": "1999-10-25",
+    "empreses": 54,
+    "top10": 0.029714224370389987,
+    "mitjana": 0.023977451242727963,
+    "tickers": [
+     "QCOM",
+     "ADBE",
+     "ORCL",
+     "SAP.DE",
+     "HD",
+     "MCD",
+     "VZ",
+     "CSCO",
+     "WMT",
+     "SIE.DE"
+    ]
+   },
+   {
+    "compra": "1999-10-25",
+    "venda": "1999-11-23",
+    "empreses": 54,
+    "top10": 0.14120246485468327,
+    "mitjana": 0.10493410149139372,
+    "tickers": [
+     "ADBE",
+     "QCOM",
+     "WMT",
+     "WFC",
+     "AAPL",
+     "GE",
+     "AZN.L",
+     "HD",
+     "JNJ",
+     "MRK"
+    ]
+   },
+   {
+    "compra": "1999-11-23",
+    "venda": "1999-12-23",
+    "empreses": 55,
+    "top10": 0.1786251028038392,
+    "mitjana": 0.045559682455564174,
+    "tickers": [
+     "QCOM",
+     "AMD",
+     "NVDA",
+     "ORCL",
+     "CSCO",
+     "TXN",
+     "CMCSA",
+     "AAPL",
+     "DTE.DE",
+     "ADBE"
+    ]
+   },
+   {
+    "compra": "1999-12-23",
+    "venda": "2000-01-25",
+    "empreses": 55,
+    "top10": 0.009870214521961029,
+    "mitjana": -0.01229609585467373,
+    "tickers": [
+     "QCOM",
+     "ORCL",
+     "SAP.DE",
+     "NVDA",
+     "HD",
+     "CMCSA",
+     "CSCO",
+     "SIE.DE",
+     "TXN",
+     "WMT"
+    ]
+   },
+   {
+    "compra": "2000-01-25",
+    "venda": "2000-02-24",
+    "empreses": 55,
+    "top10": 0.10511986060779133,
+    "mitjana": -0.019194732682623977,
+    "tickers": [
+     "SIE.DE",
+     "AAPL",
+     "AMD",
+     "TXN",
+     "INTC",
+     "CSCO",
+     "CMCSA",
+     "ALV.DE",
+     "COST",
+     "SAP.DE"
+    ]
+   },
+   {
+    "compra": "2000-02-24",
+    "venda": "2000-03-24",
+    "empreses": 57,
+    "top10": 0.13524673280981236,
+    "mitjana": 0.12226566842686815,
+    "tickers": [
+     "NVDA",
+     "ORCL",
+     "ADBE",
+     "TXN",
+     "CSCO",
+     "AAPL",
+     "SIE.DE",
+     "DTE.DE",
+     "SAP.DE",
+     "QCOM"
+    ]
+   },
+   {
+    "compra": "2000-03-24",
+    "venda": "2000-04-25",
+    "empreses": 57,
+    "top10": -0.018014959123563823,
+    "mitjana": 0.02001517480842912,
+    "tickers": [
+     "AMD",
+     "ADBE",
+     "AAPL",
+     "DIS",
+     "NVDA",
+     "INTC",
+     "ORCL",
+     "CSCO",
+     "TXN",
+     "JPM"
+    ]
+   },
+   {
+    "compra": "2000-04-25",
+    "venda": "2000-05-24",
+    "empreses": 57,
+    "top10": -0.06155060591513091,
+    "mitjana": -0.032477148344867736,
+    "tickers": [
+     "AMD",
+     "7203.T",
+     "UNH",
+     "COST",
+     "GE",
+     "ISP.MI",
+     "INGA.AS",
+     "SIE.DE",
+     "DIS",
+     "ABT"
+    ]
+   },
+   {
+    "compra": "2000-05-24",
+    "venda": "2000-06-23",
+    "empreses": 57,
+    "top10": 0.022669308170130444,
+    "mitjana": 0.013521347387093648,
+    "tickers": [
+     "NVDA",
+     "UNH",
+     "ABT",
+     "INGA.AS",
+     "PEP",
+     "NESN.SW",
+     "CVX",
+     "WFC",
+     "XOM",
+     "NOVN.SW"
+    ]
+   },
+   {
+    "compra": "2000-06-23",
+    "venda": "2000-07-25",
+    "empreses": 57,
+    "top10": -0.027877941213509373,
+    "mitjana": 0.022355672072052253,
+    "tickers": [
+     "NVDA",
+     "AMD",
+     "ORCL",
+     "INTC",
+     "ADBE",
+     "UNH",
+     "TXN",
+     "CSCO",
+     "AZN.L",
+     "DIS"
+    ]
+   },
+   {
+    "compra": "2000-07-25",
+    "venda": "2000-08-23",
+    "empreses": 57,
+    "top10": 0.04286531598409066,
+    "mitjana": 0.03592726261499787,
+    "tickers": [
+     "SIE.DE",
+     "BA",
+     "PEP",
+     "NEE",
+     "ISP.MI",
+     "INGA.AS",
+     "HSBA.L",
+     "GE",
+     "CSCO",
+     "NESN.SW"
+    ]
+   },
+   {
+    "compra": "2000-08-23",
+    "venda": "2000-09-22",
+    "empreses": 57,
+    "top10": -0.04852662933650226,
+    "mitjana": -0.01986907743949362,
+    "tickers": [
+     "UNH",
+     "ORCL",
+     "HSBA.L",
+     "NVDA",
+     "ENI.MI",
+     "INTC",
+     "ISP.MI",
+     "NEE",
+     "INGA.AS",
+     "TMO"
+    ]
+   },
+   {
+    "compra": "2000-09-22",
+    "venda": "2000-10-23",
+    "empreses": 57,
+    "top10": 0.0024257832357174602,
+    "mitjana": -0.035556316300179476,
+    "tickers": [
+     "ADBE",
+     "TMO",
+     "NEE",
+     "AZN.L",
+     "UNH",
+     "ABT",
+     "BA",
+     "NESN.SW",
+     "XOM",
+     "PEP"
+    ]
+   },
+   {
+    "compra": "2000-10-23",
+    "venda": "2000-11-21",
+    "empreses": 78,
+    "top10": 0.09435086217854437,
+    "mitjana": 0.010907643639793824,
+    "tickers": [
+     "UNH",
+     "INGA.AS",
+     "IBE.MC",
+     "MRK",
+     "ABT",
+     "PEP",
+     "ULVR.L",
+     "NOVN.SW",
+     "DHR",
+     "OR.PA"
+    ]
+   },
+   {
+    "compra": "2000-11-21",
+    "venda": "2000-12-21",
+    "empreses": 78,
+    "top10": -0.01118264442024076,
+    "mitjana": -0.04572461962770626,
+    "tickers": [
+     "SAN.PA",
+     "UNH",
+     "ULVR.L",
+     "NEE",
+     "BA",
+     "ENI.MI",
+     "PG",
+     "OR.PA",
+     "DHR",
+     "INGA.AS"
+    ]
+   },
+   {
+    "compra": "2000-12-21",
+    "venda": "2001-01-22",
+    "empreses": 78,
+    "top10": -0.056821260627237635,
+    "mitjana": 0.06875180123571863,
+    "tickers": [
+     "NKE",
+     "NEE",
+     "WFC",
+     "MRK",
+     "ULVR.L",
+     "AZN.L",
+     "UNH",
+     "RIO.L",
+     "AI.PA",
+     "JNJ"
+    ]
+   },
+   {
+    "compra": "2001-01-22",
+    "venda": "2001-02-20",
+    "empreses": 78,
+    "top10": -0.0211318605121834,
+    "mitjana": -0.02213653417519255,
+    "tickers": [
+     "CMCSA",
+     "BBVA.MC",
+     "RIO.L",
+     "ISP.MI",
+     "HSBA.L",
+     "VZ",
+     "BRK-B",
+     "JPM",
+     "NKE",
+     "COST"
+    ]
+   },
+   {
+    "compra": "2001-02-20",
+    "venda": "2001-03-21",
+    "empreses": 78,
+    "top10": -0.12164414109013058,
+    "mitjana": -0.0872966559698288,
+    "tickers": [
+     "ATCO-A.ST",
+     "IBE.MC",
+     "RIO.L",
+     "BRK-B",
+     "TMO",
+     "VOLV-B.ST",
+     "LIN",
+     "ULVR.L",
+     "PG",
+     "BA"
+    ]
+   },
+   {
+    "compra": "2001-03-21",
+    "venda": "2001-04-20",
+    "empreses": 78,
+    "top10": 0.07377632184523264,
+    "mitjana": 0.10351332103167199,
+    "tickers": [
+     "ENI.MI",
+     "CAT",
+     "CVX",
+     "LIN",
+     "BAC",
+     "IBE.MC",
+     "AZN.L",
+     "7203.T",
+     "AI.PA",
+     "NVDA"
+    ]
+   },
+   {
+    "compra": "2001-04-20",
+    "venda": "2001-05-21",
+    "empreses": 79,
+    "top10": 0.06763169815171856,
+    "mitjana": 0.051162234591276085,
+    "tickers": [
+     "CAT",
+     "BAC",
+     "LIN",
+     "NVDA",
+     "IBE.MC",
+     "AMD",
+     "VZ",
+     "CVX",
+     "AI.PA",
+     "RIO.L"
+    ]
+   },
+   {
+    "compra": "2001-05-21",
+    "venda": "2001-06-19",
+    "empreses": 79,
+    "top10": -0.05741829410115155,
+    "mitjana": -0.06374424598019192,
+    "tickers": [
+     "LIN",
+     "CAT",
+     "AMD",
+     "AI.PA",
+     "SAN.PA",
+     "RIO.L",
+     "BA",
+     "CVX",
+     "BAC",
+     "REP.MC"
+    ]
+   },
+   {
+    "compra": "2001-06-19",
+    "venda": "2001-07-18",
+    "empreses": 79,
+    "top10": -0.014773847989288024,
+    "mitjana": -0.02580526432494588,
+    "tickers": [
+     "BAC",
+     "ULVR.L",
+     "JNJ",
+     "AZN.L",
+     "NESN.SW",
+     "COST",
+     "NVDA",
+     "CAT",
+     "CVX",
+     "SAN.PA"
+    ]
+   },
+   {
+    "compra": "2001-07-18",
+    "venda": "2001-08-16",
+    "empreses": 79,
+    "top10": -0.03159101033241272,
+    "mitjana": -0.011418020330302522,
+    "tickers": [
+     "AAPL",
+     "BAC",
+     "COST",
+     "UNH",
+     "JNJ",
+     "MSFT",
+     "HD",
+     "CAT",
+     "WMT",
+     "VZ"
+    ]
+   },
+   {
+    "compra": "2001-08-16",
+    "venda": "2001-09-14",
+    "empreses": 79,
+    "top10": -0.07661809639252781,
+    "mitjana": -0.11922511346493844,
+    "tickers": [
+     "JNJ",
+     "CAT",
+     "RMS.PA",
+     "NTGY.MC",
+     "NVDA",
+     "ABT",
+     "ULVR.L",
+     "UNH",
+     "NKE",
+     "BRK-B"
+    ]
+   },
+   {
+    "compra": "2001-09-14",
+    "venda": "2001-10-15",
+    "empreses": 79,
+    "top10": -0.011868173625056277,
+    "mitjana": 0.032949499784753096,
+    "tickers": [
+     "JNJ",
+     "LIN",
+     "PEP",
+     "SAN.PA",
+     "PG",
+     "UNH",
+     "KO",
+     "CVX",
+     "IBE.MC",
+     "NKE"
+    ]
+   },
+   {
+    "compra": "2001-10-15",
+    "venda": "2001-11-13",
+    "empreses": 80,
+    "top10": 0.03481402472371894,
+    "mitjana": 0.0685604354351563,
+    "tickers": [
+     "SAN.PA",
+     "NVDA",
+     "BRK-B",
+     "ABT",
+     "UNH",
+     "JNJ",
+     "MCD",
+     "CVX",
+     "NKE",
+     "CAT"
+    ]
+   },
+   {
+    "compra": "2001-11-13",
+    "venda": "2001-12-12",
+    "empreses": 80,
+    "top10": 0.03973040384660117,
+    "mitjana": 0.042816288677262206,
+    "tickers": [
+     "NVDA",
+     "PG",
+     "BAC",
+     "JNJ",
+     "KO",
+     "NKE",
+     "PEP",
+     "2330.TW",
+     "COST",
+     "WMT"
+    ]
+   },
+   {
+    "compra": "2001-12-12",
+    "venda": "2002-01-10",
+    "empreses": 80,
+    "top10": 0.03802741188465033,
+    "mitjana": 0.007265838012688264,
+    "tickers": [
+     "NVDA",
+     "2330.TW",
+     "NKE",
+     "IBM",
+     "005930.KS",
+     "UNH",
+     "SAN.PA",
+     "LIN",
+     "ATCO-A.ST",
+     "RMS.PA"
+    ]
+   },
+   {
+    "compra": "2002-01-10",
+    "venda": "2002-02-08",
+    "empreses": 80,
+    "top10": -0.053790849185863854,
+    "mitjana": -0.023423377031861096,
+    "tickers": [
+     "005930.KS",
+     "INTC",
+     "2330.TW",
+     "CSCO",
+     "ATCO-A.ST",
+     "SIE.DE",
+     "RIO.L",
+     "VOLV-B.ST",
+     "NKE",
+     "NVDA"
+    ]
+   },
+   {
+    "compra": "2002-02-08",
+    "venda": "2002-03-11",
+    "empreses": 81,
+    "top10": 0.03632921531811291,
+    "mitjana": 0.09179076267328143,
+    "tickers": [
+     "AAPL",
+     "RIO.L",
+     "PG",
+     "NKE",
+     "UNH",
+     "ATCO-A.ST",
+     "005930.KS",
+     "WMT",
+     "LIN",
+     "ULVR.L"
+    ]
+   },
+   {
+    "compra": "2002-03-11",
+    "venda": "2002-04-09",
+    "empreses": 82,
+    "top10": -0.04994252004057446,
+    "mitjana": -0.038256125261931694,
+    "tickers": [
+     "AMZN",
+     "ASML.AS",
+     "6861.T",
+     "VOLV-B.ST",
+     "6758.T",
+     "005930.KS",
+     "CAT",
+     "DHR",
+     "LIN",
+     "SIE.DE"
+    ]
+   },
+   {
+    "compra": "2002-04-09",
+    "venda": "2002-05-08",
+    "empreses": 82,
+    "top10": 0.023781857111567772,
+    "mitjana": -0.010821563134553193,
+    "tickers": [
+     "005930.KS",
+     "PG",
+     "6861.T",
+     "AAPL",
+     "UNH",
+     "KO",
+     "BA",
+     "BAC",
+     "ISP.MI",
+     "6758.T"
+    ]
+   },
+   {
+    "compra": "2002-05-08",
+    "venda": "2002-06-06",
+    "empreses": 82,
+    "top10": -0.03081332910957233,
+    "mitjana": -0.05657843042222416,
+    "tickers": [
+     "AMZN",
+     "UNH",
+     "BAC",
+     "KO",
+     "PG",
+     "NTGY.MC",
+     "WFC",
+     "ULVR.L",
+     "NESN.SW",
+     "NOVN.SW"
+    ]
+   },
+   {
+    "compra": "2002-06-06",
+    "venda": "2002-07-05",
+    "empreses": 83,
+    "top10": -0.05760022476375737,
+    "mitjana": -0.04449958092547224,
+    "tickers": [
+     "9432.T",
+     "UNH",
+     "PG",
+     "NOVO-B.CO",
+     "MCD",
+     "ULVR.L",
+     "PEP",
+     "RMS.PA",
+     "BAC",
+     "AMZN"
+    ]
+   },
+   {
+    "compra": "2002-07-05",
+    "venda": "2002-08-05",
+    "empreses": 84,
+    "top10": -0.1541929294759202,
+    "mitjana": -0.1701921166065448,
+    "tickers": [
+     "AI.PA",
+     "ENI.MI",
+     "KO",
+     "VOLV-B.ST",
+     "AIR.PA",
+     "005930.KS",
+     "NOVN.SW",
+     "6861.T",
+     "BA",
+     "TTE.PA"
+    ]
+   },
+   {
+    "compra": "2002-08-05",
+    "venda": "2002-09-03",
+    "empreses": 84,
+    "top10": 0.006401872192974179,
+    "mitjana": 0.03215302177414423,
+    "tickers": [
+     "PG",
+     "ULVR.L",
+     "WFC",
+     "ENI.MI",
+     "NEE",
+     "KO",
+     "BRK-B",
+     "NOVN.SW",
+     "AIR.PA",
+     "JNJ"
+    ]
+   },
+   {
+    "compra": "2002-09-03",
+    "venda": "2002-10-02",
+    "empreses": 84,
+    "top10": -0.010749760561698374,
+    "mitjana": -0.05209681064875834,
+    "tickers": [
+     "BAC",
+     "WFC",
+     "005930.KS",
+     "NEE",
+     "LIN",
+     "WMT",
+     "AMZN",
+     "UNH",
+     "BRK-B",
+     "TMO"
+    ]
+   },
+   {
+    "compra": "2002-10-02",
+    "venda": "2002-10-31",
+    "empreses": 84,
+    "top10": 0.029011848954705478,
+    "mitjana": 0.09017299933739051,
+    "tickers": [
+     "AMZN",
+     "PG",
+     "JNJ",
+     "ULVR.L",
+     "ABT",
+     "OR.PA",
+     "UNH",
+     "7203.T",
+     "QCOM",
+     "IBE.MC"
+    ]
+   },
+   {
+    "compra": "2002-10-31",
+    "venda": "2002-11-29",
+    "empreses": 85,
+    "top10": 0.04153961328580182,
+    "mitjana": 0.08623203169828939,
+    "tickers": [
+     "AMZN",
+     "ULVR.L",
+     "UNH",
+     "MRK",
+     "TMO",
+     "NEE",
+     "MSFT",
+     "WFC",
+     "VZ",
+     "NOKIA.HE"
+    ]
+   },
+   {
+    "compra": "2002-11-29",
+    "venda": "2002-12-30",
+    "empreses": 85,
+    "top10": -0.12300487841140542,
+    "mitjana": -0.08475593254452327,
+    "tickers": [
+     "AMZN",
+     "QCOM",
+     "ORCL",
+     "NOKIA.HE",
+     "005930.KS",
+     "CSCO",
+     "MRK",
+     "CAT",
+     "IBM",
+     "NTGY.MC"
+    ]
+   },
+   {
+    "compra": "2002-12-30",
+    "venda": "2003-01-28",
+    "empreses": 85,
+    "top10": -0.05873883594093728,
+    "mitjana": -0.038266014271361816,
+    "tickers": [
+     "TMO",
+     "LIN",
+     "NEE",
+     "BAC",
+     "DHR",
+     "BRK-B",
+     "ACS.MC",
+     "ENI.MI",
+     "VZ",
+     "7203.T"
+    ]
+   },
+   {
+    "compra": "2003-01-28",
+    "venda": "2003-02-26",
+    "empreses": 85,
+    "top10": 0.0022657797686163605,
+    "mitjana": -0.012797180315328461,
+    "tickers": [
+     "IBE.MC",
+     "REP.MC",
+     "AMZN",
+     "9984.T",
+     "ACS.MC",
+     "ORCL",
+     "CMCSA",
+     "TEF.MC",
+     "CSCO",
+     "NTGY.MC"
+    ]
+   },
+   {
+    "compra": "2003-02-26",
+    "venda": "2003-03-27",
+    "empreses": 85,
+    "top10": 0.07418860483920198,
+    "mitjana": 0.049450376134710275,
+    "tickers": [
+     "ADBE",
+     "CMCSA",
+     "IBE.MC",
+     "AMZN",
+     "ORCL",
+     "RIO.L",
+     "CAT",
+     "DHR",
+     "CSCO",
+     "NEE"
+    ]
+   },
+   {
+    "compra": "2003-03-27",
+    "venda": "2003-04-25",
+    "empreses": 85,
+    "top10": 0.011867534373201039,
+    "mitjana": 0.03725372421338465,
+    "tickers": [
+     "AMZN",
+     "ADBE",
+     "CAT",
+     "QCOM",
+     "NKE",
+     "CMCSA",
+     "REP.MC",
+     "IBE.MC",
+     "DHR",
+     "NOVO-B.CO"
+    ]
+   },
+   {
+    "compra": "2003-04-25",
+    "venda": "2003-05-26",
+    "empreses": 85,
+    "top10": 0.07643159753935244,
+    "mitjana": 0.038192179511462414,
+    "tickers": [
+     "SAP.DE",
+     "JPM",
+     "CMCSA",
+     "ISP.MI",
+     "ADBE",
+     "VOLV-B.ST",
+     "INTC",
+     "NVDA",
+     "ELE.MC",
+     "DIS"
+    ]
+   },
+   {
+    "compra": "2003-05-26",
+    "venda": "2003-06-24",
+    "empreses": 85,
+    "top10": 0.06958612040998588,
+    "mitjana": 0.06874733345301456,
+    "tickers": [
+     "NVDA",
+     "9984.T",
+     "AMZN",
+     "HD",
+     "AAPL",
+     "ELE.MC",
+     "TMO",
+     "NEE",
+     "JPM",
+     "UNH"
+    ]
+   },
+   {
+    "compra": "2003-06-24",
+    "venda": "2003-07-23",
+    "empreses": 85,
+    "top10": 0.11771829846192164,
+    "mitjana": 0.03856835213977997,
+    "tickers": [
+     "9984.T",
+     "AAPL",
+     "ELE.MC",
+     "MCD",
+     "ISP.MI",
+     "CAT",
+     "MRK",
+     "AMZN",
+     "UCG.MI",
+     "2330.TW"
+    ]
+   },
+   {
+    "compra": "2003-07-23",
+    "venda": "2003-08-21",
+    "empreses": 86,
+    "top10": 0.09829904914890138,
+    "mitjana": 0.04627588901889406,
+    "tickers": [
+     "INTC",
+     "ASML.AS",
+     "9984.T",
+     "AAPL",
+     "ATCO-A.ST",
+     "CAT",
+     "ACN",
+     "VOLV-B.ST",
+     "AIR.PA",
+     "005930.KS"
+    ]
+   },
+   {
+    "compra": "2003-08-21",
+    "venda": "2003-09-19",
+    "empreses": 86,
+    "top10": 0.05548428251258086,
+    "mitjana": 0.030450867405265893,
+    "tickers": [
+     "AMZN",
+     "AMD",
+     "ASML.AS",
+     "INTC",
+     "2330.TW",
+     "6861.T",
+     "SIE.DE",
+     "ATCO-A.ST",
+     "INGA.AS",
+     "ADBE"
+    ]
+   },
+   {
+    "compra": "2003-09-19",
+    "venda": "2003-10-20",
+    "empreses": 86,
+    "top10": 0.0695573849438337,
+    "mitjana": 0.018748609503149237,
+    "tickers": [
+     "9984.T",
+     "AMD",
+     "CSCO",
+     "2330.TW",
+     "MCD",
+     "ADBE",
+     "AAPL",
+     "7203.T",
+     "SAP.DE",
+     "INTC"
+    ]
+   },
+   {
+    "compra": "2003-10-20",
+    "venda": "2003-11-18",
+    "empreses": 87,
+    "top10": -0.03444816332690411,
+    "mitjana": -0.003499352744427955,
+    "tickers": [
+     "AMD",
+     "AMZN",
+     "INTC",
+     "9984.T",
+     "SAP.DE",
+     "MC.PA",
+     "0941.HK",
+     "HD",
+     "AIR.PA",
+     "ASML.AS"
+    ]
+   },
+   {
+    "compra": "2003-11-18",
+    "venda": "2003-12-17",
+    "empreses": 87,
+    "top10": 0.022212032649869262,
+    "mitjana": 0.019270493858840422,
+    "tickers": [
+     "AMD",
+     "SIE.DE",
+     "ACN",
+     "AIR.PA",
+     "ISP.MI",
+     "CSCO",
+     "BA",
+     "MCD",
+     "ROP.SW",
+     "ALV.DE"
+    ]
+   },
+   {
+    "compra": "2003-12-17",
+    "venda": "2004-01-15",
+    "empreses": 87,
+    "top10": 0.08222078882497408,
+    "mitjana": 0.06079621572004218,
+    "tickers": [
+     "QCOM",
+     "CAT",
+     "DHR",
+     "CSCO",
+     "0941.HK",
+     "AIR.PA",
+     "SIE.DE",
+     "ALV.DE",
+     "BA",
+     "LIN"
+    ]
+   },
+   {
+    "compra": "2004-01-15",
+    "venda": "2004-02-13",
+    "empreses": 87,
+    "top10": -0.009795330883337927,
+    "mitjana": 0.009252990504854125,
+    "tickers": [
+     "ASML.AS",
+     "TXN",
+     "QCOM",
+     "CSCO",
+     "0941.HK",
+     "000660.KS",
+     "VOLV-B.ST",
+     "SIE.DE",
+     "005930.KS",
+     "NVDA"
+    ]
+   },
+   {
+    "compra": "2004-02-13",
+    "venda": "2004-03-15",
+    "empreses": 87,
+    "top10": -0.060514291368915986,
+    "mitjana": -0.022731253552731364,
+    "tickers": [
+     "DIS",
+     "BA",
+     "005930.KS",
+     "NKE",
+     "SIE.DE",
+     "DHR",
+     "NOKIA.HE",
+     "TEF.MC",
+     "TMO",
+     "SAP.DE"
+    ]
+   },
+   {
+    "compra": "2004-03-15",
+    "venda": "2004-04-13",
+    "empreses": 87,
+    "top10": 0.061876214837530516,
+    "mitjana": 0.057735823380395,
+    "tickers": [
+     "000660.KS",
+     "AAPL",
+     "QCOM",
+     "NKE",
+     "MCD",
+     "JPM",
+     "ENI.MI",
+     "CVX",
+     "7203.T",
+     "UNH"
+    ]
+   },
+   {
+    "compra": "2004-04-13",
+    "venda": "2004-05-12",
+    "empreses": 87,
+    "top10": -0.10541219800444387,
+    "mitjana": -0.046462072600661035,
+    "tickers": [
+     "AMD",
+     "005930.KS",
+     "000660.KS",
+     "NVDA",
+     "NOVO-B.CO",
+     "9984.T",
+     "AIR.PA",
+     "9432.T",
+     "QCOM",
+     "UNH"
+    ]
+   },
+   {
+    "compra": "2004-05-12",
+    "venda": "2004-06-10",
+    "empreses": 87,
+    "top10": 0.0340568956740769,
+    "mitjana": 0.040895637289821776,
+    "tickers": [
+     "000660.KS",
+     "ABT",
+     "ADBE",
+     "JNJ",
+     "BA",
+     "PG",
+     "NOVN.SW",
+     "NESN.SW",
+     "AAPL",
+     "BP.L"
+    ]
+   },
+   {
+    "compra": "2004-06-10",
+    "venda": "2004-07-09",
+    "empreses": 87,
+    "top10": -1.3794877986228471e-05,
+    "mitjana": -0.012545049331158213,
+    "tickers": [
+     "AAPL",
+     "BA",
+     "QCOM",
+     "7203.T",
+     "COST",
+     "ADBE",
+     "000660.KS",
+     "VOLV-B.ST",
+     "TTE.PA",
+     "AIR.PA"
+    ]
+   },
+   {
+    "compra": "2004-07-09",
+    "venda": "2004-08-09",
+    "empreses": 87,
+    "top10": -0.039870338216410686,
+    "mitjana": -0.0518682403672564,
+    "tickers": [
+     "QCOM",
+     "XOM",
+     "REP.MC",
+     "ACN",
+     "ITX.MC",
+     "CVX",
+     "IBE.MC",
+     "ISP.MI",
+     "BA",
+     "NKE"
+    ]
+   },
+   {
+    "compra": "2004-08-09",
+    "venda": "2004-09-07",
+    "empreses": 87,
+    "top10": 0.055923753471418335,
+    "mitjana": 0.05436055792351632,
+    "tickers": [
+     "VZ",
+     "BP.L",
+     "NEE",
+     "BA",
+     "INGA.AS",
+     "ENI.MI",
+     "VOLV-B.ST",
+     "CVX",
+     "TTE.PA",
+     "XOM"
+    ]
+   },
+   {
+    "compra": "2004-09-07",
+    "venda": "2004-10-06",
+    "empreses": 87,
+    "top10": 0.04989456247013685,
+    "mitjana": 0.03915069469906043,
+    "tickers": [
+     "AAPL",
+     "9984.T",
+     "QCOM",
+     "LIN",
+     "CVX",
+     "BA",
+     "ENI.MI",
+     "XOM",
+     "NOVO-B.CO",
+     "ABT"
+    ]
+   },
+   {
+    "compra": "2004-10-06",
+    "venda": "2004-11-04",
+    "empreses": 87,
+    "top10": 0.0264458930177231,
+    "mitjana": 0.015098315665661334,
+    "tickers": [
+     "AIR.PA",
+     "QCOM",
+     "ADBE",
+     "AAPL",
+     "ENI.MI",
+     "9984.T",
+     "UNH",
+     "BP.L",
+     "RIO.L",
+     "ATCO-A.ST"
+    ]
+   },
+   {
+    "compra": "2004-11-04",
+    "venda": "2004-12-03",
+    "empreses": 87,
+    "top10": 0.06771571846415547,
+    "mitjana": 0.02438995689689276,
+    "tickers": [
+     "ADBE",
+     "AAPL",
+     "UNH",
+     "BBVA.MC",
+     "COST",
+     "AMD",
+     "DHR",
+     "HD",
+     "NKE",
+     "INGA.AS"
+    ]
+   },
+   {
+    "compra": "2004-12-03",
+    "venda": "2005-01-03",
+    "empreses": 87,
+    "top10": 0.0020947133827374344,
+    "mitjana": 0.017008067769883915,
+    "tickers": [
+     "AAPL",
+     "ADBE",
+     "AMD",
+     "0941.HK",
+     "MCD",
+     "LIN",
+     "ITX.MC",
+     "CAT",
+     "UNH",
+     "NKE"
+    ]
+   },
+   {
+    "compra": "2005-01-03",
+    "venda": "2005-02-01",
+    "empreses": 87,
+    "top10": -0.010020175163275236,
+    "mitjana": 0.001958906991773279,
+    "tickers": [
+     "UCG.MI",
+     "CMCSA",
+     "NOVO-B.CO",
+     "CAT",
+     "UNH",
+     "NKE",
+     "ADBE",
+     "ABT",
+     "BBVA.MC",
+     "ISP.MI"
+    ]
+   },
+   {
+    "compra": "2005-02-01",
+    "venda": "2005-03-02",
+    "empreses": 87,
+    "top10": 0.05042011579637491,
+    "mitjana": 0.03283458232956243,
+    "tickers": [
+     "NVDA",
+     "AAPL",
+     "RIO.L",
+     "ACS.MC",
+     "ATCO-A.ST",
+     "MCD",
+     "ORCL",
+     "DIS",
+     "NEE",
+     "JNJ"
+    ]
+   },
+   {
+    "compra": "2005-03-02",
+    "venda": "2005-03-31",
+    "empreses": 87,
+    "top10": -0.06420973440510121,
+    "mitjana": -0.014538073444258967,
+    "tickers": [
+     "NVDA",
+     "XOM",
+     "RIO.L",
+     "CVX",
+     "TXN",
+     "AAPL",
+     "UNH",
+     "ASML.AS",
+     "MCD",
+     "000660.KS"
+    ]
+   },
+   {
+    "compra": "2005-03-31",
+    "venda": "2005-04-29",
+    "empreses": 88,
+    "top10": -0.029377813141606278,
+    "mitjana": -0.030585173178617874,
+    "tickers": [
+     "0700.HK",
+     "ISP.MI",
+     "ADBE",
+     "UNH",
+     "CMCSA",
+     "SAN.PA",
+     "JNJ",
+     "AAPL",
+     "IBE.MC",
+     "BA"
+    ]
+   },
+   {
+    "compra": "2005-04-29",
+    "venda": "2005-05-30",
+    "empreses": 89,
+    "top10": 0.04871177400160511,
+    "mitjana": 0.06452899777674036,
+    "tickers": [
+     "0700.HK",
+     "ROP.SW",
+     "SAN.PA",
+     "NOKIA.HE",
+     "0941.HK",
+     "BA",
+     "PEP",
+     "ABT",
+     "2330.TW",
+     "NEE"
+    ]
+   },
+   {
+    "compra": "2005-05-30",
+    "venda": "2005-06-28",
+    "empreses": 89,
+    "top10": -0.003369620322417366,
+    "mitjana": 0.00808397036067049,
+    "tickers": [
+     "000660.KS",
+     "NVDA",
+     "INTC",
+     "ACS.MC",
+     "ROP.SW",
+     "BA",
+     "AAPL",
+     "SAN.PA",
+     "TXN",
+     "CRM"
+    ]
+   },
+   {
+    "compra": "2005-06-28",
+    "venda": "2005-07-27",
+    "empreses": 90,
+    "top10": 0.06430649123768693,
+    "mitjana": 0.052047795626352436,
+    "tickers": [
+     "0700.HK",
+     "2330.TW",
+     "000660.KS",
+     "ATCO-A.ST",
+     "AIR.PA",
+     "0941.HK",
+     "GOOGL",
+     "ACS.MC",
+     "TTE.PA",
+     "NEE"
+    ]
+   },
+   {
+    "compra": "2005-07-27",
+    "venda": "2005-08-25",
+    "empreses": 90,
+    "top10": -0.01412933352780299,
+    "mitjana": -0.010652479878837938,
+    "tickers": [
+     "000660.KS",
+     "CRM",
+     "AAPL",
+     "0941.HK",
+     "ASML.AS",
+     "ROP.SW",
+     "TXN",
+     "MC.PA",
+     "BA",
+     "RIO.L"
+    ]
+   },
+   {
+    "compra": "2005-08-25",
+    "venda": "2005-09-23",
+    "empreses": 91,
+    "top10": 0.08715383973314487,
+    "mitjana": 0.03604456697511674,
+    "tickers": [
+     "0700.HK",
+     "FER.MC",
+     "9984.T",
+     "AAPL",
+     "BA",
+     "NVDA",
+     "REP.MC",
+     "0941.HK",
+     "ENI.MI",
+     "7203.T"
+    ]
+   },
+   {
+    "compra": "2005-09-23",
+    "venda": "2005-10-24",
+    "empreses": 91,
+    "top10": -0.01924321146483978,
+    "mitjana": 0.008754234364083353,
+    "tickers": [
+     "000660.KS",
+     "GOOGL",
+     "0941.HK",
+     "AAPL",
+     "RIO.L",
+     "0700.HK",
+     "REP.MC",
+     "RMS.PA",
+     "FER.MC",
+     "ROP.SW"
+    ]
+   },
+   {
+    "compra": "2005-10-24",
+    "venda": "2005-11-22",
+    "empreses": 91,
+    "top10": 0.1107045179653385,
+    "mitjana": 0.06044345046776467,
+    "tickers": [
+     "CRM",
+     "AAPL",
+     "AMZN",
+     "GOOGL",
+     "9984.T",
+     "UNH",
+     "QCOM",
+     "NOVN.SW",
+     "SAP.DE",
+     "ALV.DE"
+    ]
+   },
+   {
+    "compra": "2005-11-22",
+    "venda": "2005-12-21",
+    "empreses": 91,
+    "top10": 0.09855490344251777,
+    "mitjana": 0.031069722251036665,
+    "tickers": [
+     "9984.T",
+     "CRM",
+     "AMD",
+     "6861.T",
+     "NVDA",
+     "RIO.L",
+     "7203.T",
+     "AAPL",
+     "UCG.MI",
+     "ATCO-A.ST"
+    ]
+   },
+   {
+    "compra": "2005-12-21",
+    "venda": "2006-01-20",
+    "empreses": 91,
+    "top10": 0.014644871409201444,
+    "mitjana": 0.009752562924570054,
+    "tickers": [
+     "000660.KS",
+     "9984.T",
+     "ITX.MC",
+     "AMD",
+     "ADBE",
+     "UCG.MI",
+     "GOOGL",
+     "RIO.L",
+     "6861.T",
+     "0941.HK"
+    ]
+   },
+   {
+    "compra": "2006-01-20",
+    "venda": "2006-02-20",
+    "empreses": 91,
+    "top10": 0.0207673717210466,
+    "mitjana": 0.027218751308701345,
+    "tickers": [
+     "CRM",
+     "0700.HK",
+     "AAPL",
+     "AMD",
+     "NVDA",
+     "RIO.L",
+     "QCOM",
+     "ADBE",
+     "ACN",
+     "005930.KS"
+    ]
+   },
+   {
+    "compra": "2006-02-20",
+    "venda": "2006-03-21",
+    "empreses": 91,
+    "top10": 0.008558230093446384,
+    "mitjana": 0.013300770840502976,
+    "tickers": [
+     "ATCO-A.ST",
+     "NVDA",
+     "7203.T",
+     "CAT",
+     "ITX.MC",
+     "0700.HK",
+     "INGA.AS",
+     "UCG.MI",
+     "AMD",
+     "ALV.DE"
+    ]
+   },
+   {
+    "compra": "2006-03-21",
+    "venda": "2006-04-20",
+    "empreses": 91,
+    "top10": 0.03861239566868517,
+    "mitjana": 0.02294343131561605,
+    "tickers": [
+     "0700.HK",
+     "CRM",
+     "QCOM",
+     "NOVO-B.CO",
+     "ISP.MI",
+     "COST",
+     "INGA.AS",
+     "CAT",
+     "AIR.PA",
+     "NVDA"
+    ]
+   },
+   {
+    "compra": "2006-04-20",
+    "venda": "2006-05-19",
+    "empreses": 91,
+    "top10": -0.07336132963827739,
+    "mitjana": -0.04295263934993812,
+    "tickers": [
+     "0700.HK",
+     "RIO.L",
+     "6758.T",
+     "0941.HK",
+     "CAT",
+     "ITX.MC",
+     "2330.TW",
+     "BA",
+     "SAP.DE",
+     "7203.T"
+    ]
+   },
+   {
+    "compra": "2006-05-19",
+    "venda": "2006-06-20",
+    "empreses": 91,
+    "top10": -0.02272857048185587,
+    "mitjana": -0.022177825418817063,
+    "tickers": [
+     "000660.KS",
+     "DIS",
+     "CMCSA",
+     "KO",
+     "MRK",
+     "9432.T",
+     "WMT",
+     "BRK-B",
+     "UCG.MI",
+     "0700.HK"
+    ]
+   },
+   {
+    "compra": "2006-06-20",
+    "venda": "2006-07-19",
+    "empreses": 91,
+    "top10": 0.01664518468010846,
+    "mitjana": 0.011150758163759135,
+    "tickers": [
+     "AZN.L",
+     "BA",
+     "ITX.MC",
+     "ORCL",
+     "BRK-B",
+     "WMT",
+     "MRK",
+     "0941.HK",
+     "ELE.MC",
+     "DHR"
+    ]
+   },
+   {
+    "compra": "2006-07-19",
+    "venda": "2006-08-17",
+    "empreses": 92,
+    "top10": 0.0591200194082499,
+    "mitjana": 0.06235507266905667,
+    "tickers": [
+     "CVX",
+     "MRK",
+     "XOM",
+     "9432.T",
+     "PEP",
+     "0941.HK",
+     "ORCL",
+     "ROP.SW",
+     "ABT",
+     "VOLV-B.ST"
+    ]
+   },
+   {
+    "compra": "2006-08-17",
+    "venda": "2006-09-15",
+    "empreses": 92,
+    "top10": 0.03705326975770547,
+    "mitjana": 0.017467124063466875,
+    "tickers": [
+     "0700.HK",
+     "0941.HK",
+     "ORCL",
+     "IBE.MC",
+     "TMO",
+     "INGA.AS",
+     "ELE.MC",
+     "NVDA",
+     "AZN.L",
+     "ROP.SW"
+    ]
+   },
+   {
+    "compra": "2006-09-15",
+    "venda": "2006-10-16",
+    "empreses": 92,
+    "top10": 0.08938834184218733,
+    "mitjana": 0.057714037067738456,
+    "tickers": [
+     "0700.HK",
+     "000660.KS",
+     "ORCL",
+     "VOLV-B.ST",
+     "IBE.MC",
+     "NVDA",
+     "NTGY.MC",
+     "ELE.MC",
+     "0941.HK",
+     "MRK"
+    ]
+   },
+   {
+    "compra": "2006-10-16",
+    "venda": "2006-11-14",
+    "empreses": 92,
+    "top10": 0.027255168062233638,
+    "mitjana": 0.024065917506051398,
+    "tickers": [
+     "NVDA",
+     "CRM",
+     "CMCSA",
+     "ISP.MI",
+     "0941.HK",
+     "ITX.MC",
+     "ORCL",
+     "MCD",
+     "9432.T",
+     "VOLV-B.ST"
+    ]
+   },
+   {
+    "compra": "2006-11-14",
+    "venda": "2006-12-13",
+    "empreses": 92,
+    "top10": -0.011919654944512758,
+    "mitjana": 0.0064948194276788955,
+    "tickers": [
+     "NVDA",
+     "0700.HK",
+     "CRM",
+     "CSCO",
+     "0941.HK",
+     "AAPL",
+     "RMS.PA",
+     "NTGY.MC",
+     "ORCL",
+     "VOLV-B.ST"
+    ]
+   },
+   {
+    "compra": "2006-12-13",
+    "venda": "2007-01-16",
+    "empreses": 92,
+    "top10": 0.04491732225567403,
+    "mitjana": 0.02406457413936737,
+    "tickers": [
+     "CMCSA",
+     "ITX.MC",
+     "0700.HK",
+     "RMS.PA",
+     "ACS.MC",
+     "MCD",
+     "VOLV-B.ST",
+     "TEF.MC",
+     "CVX",
+     "ELE.MC"
+    ]
+   },
+   {
+    "compra": "2007-01-16",
+    "venda": "2007-02-14",
+    "empreses": 92,
+    "top10": 0.00493200810481047,
+    "mitjana": 0.016019498856476178,
+    "tickers": [
+     "AAPL",
+     "TMO",
+     "ELE.MC",
+     "CSCO",
+     "0700.HK",
+     "ACN",
+     "0941.HK",
+     "TEF.MC",
+     "ITX.MC",
+     "MSFT"
+    ]
+   },
+   {
+    "compra": "2007-02-14",
+    "venda": "2007-03-16",
+    "empreses": 92,
+    "top10": -0.042789259948406135,
+    "mitjana": -0.04173590957579663,
+    "tickers": [
+     "ITX.MC",
+     "CRM",
+     "VOLV-B.ST",
+     "FER.MC",
+     "NOVO-B.CO",
+     "NEE",
+     "ACN",
+     "NTGY.MC",
+     "NKE",
+     "9432.T"
+    ]
+   },
+   {
+    "compra": "2007-03-16",
+    "venda": "2007-04-17",
+    "empreses": 94,
+    "top10": 0.041810332715665054,
+    "mitjana": 0.06506174549540174,
+    "tickers": [
+     "RMS.PA",
+     "ELE.MC",
+     "QCOM",
+     "NEE",
+     "GRF.MC",
+     "BA",
+     "VOLV-B.ST",
+     "NTGY.MC",
+     "9984.T",
+     "NKE"
+    ]
+   },
+   {
+    "compra": "2007-04-17",
+    "venda": "2007-05-16",
+    "empreses": 94,
+    "top10": 0.08748754029571756,
+    "mitjana": 0.03041804643427649,
+    "tickers": [
+     "GRF.MC",
+     "SIE.DE",
+     "6758.T",
+     "AMZN",
+     "ATCO-A.ST",
+     "VOLV-B.ST",
+     "ITX.MC",
+     "NOVO-B.CO",
+     "NTGY.MC",
+     "ACS.MC"
+    ]
+   },
+   {
+    "compra": "2007-05-16",
+    "venda": "2007-06-15",
+    "empreses": 94,
+    "top10": 0.06022229501238409,
+    "mitjana": 0.025577595374946426,
+    "tickers": [
+     "MA",
+     "RIO.L",
+     "VOLV-B.ST",
+     "GRF.MC",
+     "0700.HK",
+     "AAPL",
+     "NTGY.MC",
+     "NOKIA.HE",
+     "NEE",
+     "TXN"
+    ]
+   },
+   {
+    "compra": "2007-06-15",
+    "venda": "2007-07-16",
+    "empreses": 94,
+    "top10": 0.03147557212944331,
+    "mitjana": 0.026762851112522346,
+    "tickers": [
+     "SIE.DE",
+     "GRF.MC",
+     "RIO.L",
+     "NOKIA.HE",
+     "IBE.MC",
+     "CAT",
+     "NVDA",
+     "MCD",
+     "TXN",
+     "MA"
+    ]
+   },
+   {
+    "compra": "2007-07-16",
+    "venda": "2007-08-14",
+    "empreses": 94,
+    "top10": -0.08090750635433605,
+    "mitjana": -0.06217830615641018,
+    "tickers": [
+     "0700.HK",
+     "AAPL",
+     "VOLV-B.ST",
+     "AMZN",
+     "CVX",
+     "NVDA",
+     "CAT",
+     "XOM",
+     "INTC",
+     "0941.HK"
+    ]
+   },
+   {
+    "compra": "2007-08-14",
+    "venda": "2007-09-12",
+    "empreses": 94,
+    "top10": 0.01079862907197009,
+    "mitjana": 0.015927799699234135,
+    "tickers": [
+     "NOKIA.HE",
+     "CSCO",
+     "LIN",
+     "000660.KS",
+     "KO",
+     "TEF.MC",
+     "COST",
+     "TMO",
+     "DHR",
+     "PEP"
+    ]
+   },
+   {
+    "compra": "2007-09-12",
+    "venda": "2007-10-11",
+    "empreses": 94,
+    "top10": 0.08709602976319339,
+    "mitjana": 0.07278036389451006,
+    "tickers": [
+     "AMZN",
+     "NVDA",
+     "0700.HK",
+     "NOKIA.HE",
+     "INTC",
+     "ASML.AS",
+     "0941.HK",
+     "IBM",
+     "SAP.DE",
+     "CSCO"
+    ]
+   },
+   {
+    "compra": "2007-10-11",
+    "venda": "2007-11-09",
+    "empreses": 94,
+    "top10": 0.03964384874307264,
+    "mitjana": -0.035633244845153504,
+    "tickers": [
+     "0700.HK",
+     "AAPL",
+     "0941.HK",
+     "ITX.MC",
+     "CRM",
+     "MA",
+     "COST",
+     "GOOGL",
+     "LIN",
+     "RIO.L"
+    ]
+   },
+   {
+    "compra": "2007-11-09",
+    "venda": "2007-12-10",
+    "empreses": 94,
+    "top10": 0.04381293436584634,
+    "mitjana": 0.05388347137700335,
+    "tickers": [
+     "MA",
+     "RIO.L",
+     "GOOGL",
+     "NOKIA.HE",
+     "MSFT",
+     "BRK-B",
+     "IBE.MC",
+     "ITX.MC",
+     "MCD",
+     "LIN"
+    ]
+   },
+   {
+    "compra": "2007-12-10",
+    "venda": "2008-01-10",
+    "empreses": 94,
+    "top10": -0.0628538627466014,
+    "mitjana": -0.06884030885559402,
+    "tickers": [
+     "AAPL",
+     "CRM",
+     "RIO.L",
+     "COST",
+     "MA",
+     "0700.HK",
+     "AMZN",
+     "GOOGL",
+     "BRK-B",
+     "NOVO-B.CO"
+    ]
+   },
+   {
+    "compra": "2008-01-10",
+    "venda": "2008-02-08",
+    "empreses": 94,
+    "top10": -0.14293874410233923,
+    "mitjana": -0.07094894581661122,
+    "tickers": [
+     "0700.HK",
+     "NEE",
+     "KO",
+     "MRK",
+     "PEP",
+     "SHEL.L",
+     "DTE.DE",
+     "ULVR.L",
+     "AI.PA",
+     "ABT"
+    ]
+   },
+   {
+    "compra": "2008-02-08",
+    "venda": "2008-03-10",
+    "empreses": 94,
+    "top10": -0.04337330680290628,
+    "mitjana": -0.030919891143851595,
+    "tickers": [
+     "RIO.L",
+     "WMT",
+     "MA",
+     "ABT",
+     "NKE",
+     "TMO",
+     "NOVO-B.CO",
+     "BRK-B",
+     "MCD",
+     "005930.KS"
+    ]
+   },
+   {
+    "compra": "2008-03-10",
+    "venda": "2008-04-09",
+    "empreses": 94,
+    "top10": 0.07781640968130474,
+    "mitjana": 0.06402078496739354,
+    "tickers": [
+     "CRM",
+     "2330.TW",
+     "IBM",
+     "GRF.MC",
+     "NOVO-B.CO",
+     "WMT",
+     "RIO.L",
+     "ATCO-A.ST",
+     "KO",
+     "MA"
+    ]
+   },
+   {
+    "compra": "2008-04-09",
+    "venda": "2008-05-08",
+    "empreses": 94,
+    "top10": 0.07915013092791154,
+    "mitjana": 0.047831916675156176,
+    "tickers": [
+     "CRM",
+     "005930.KS",
+     "MA",
+     "LIN",
+     "COST",
+     "WMT",
+     "NOVO-B.CO",
+     "RIO.L",
+     "NKE",
+     "GRF.MC"
+    ]
+   },
+   {
+    "compra": "2008-05-08",
+    "venda": "2008-06-09",
+    "empreses": 94,
+    "top10": 0.020579164654724626,
+    "mitjana": -0.014396668822440298,
+    "tickers": [
+     "MA",
+     "RMS.PA",
+     "0700.HK",
+     "005930.KS",
+     "GRF.MC",
+     "CRM",
+     "2330.TW",
+     "RIO.L",
+     "COST",
+     "IBM"
+    ]
+   },
+   {
+    "compra": "2008-06-09",
+    "venda": "2008-07-08",
+    "empreses": 94,
+    "top10": -0.07151609939225616,
+    "mitjana": -0.07183497032394227,
+    "tickers": [
+     "CRM",
+     "000660.KS",
+     "0700.HK",
+     "WMT",
+     "8306.T",
+     "LIN",
+     "ACN",
+     "MA",
+     "6861.T",
+     "QCOM"
+    ]
+   },
+   {
+    "compra": "2008-07-08",
+    "venda": "2008-08-06",
+    "empreses": 94,
+    "top10": 0.009841515615478658,
+    "mitjana": 0.03032253030179201,
+    "tickers": [
+     "GRF.MC",
+     "ACN",
+     "COST",
+     "0700.HK",
+     "9432.T",
+     "NOVN.SW",
+     "WMT",
+     "SHEL.L",
+     "JNJ",
+     "AZN.L"
+    ]
+   },
+   {
+    "compra": "2008-08-06",
+    "venda": "2008-09-04",
+    "empreses": 95,
+    "top10": -0.04629566501623015,
+    "mitjana": -0.03671232818061193,
+    "tickers": [
+     "QCOM",
+     "9432.T",
+     "0700.HK",
+     "AZN.L",
+     "SAP.DE",
+     "RMS.PA",
+     "NOVN.SW",
+     "TMO",
+     "ACN",
+     "MCD"
+    ]
+   },
+   {
+    "compra": "2008-09-04",
+    "venda": "2008-10-03",
+    "empreses": 95,
+    "top10": -0.04768818805047779,
+    "mitjana": -0.06655395779136489,
+    "tickers": [
+     "AZN.L",
+     "WMT",
+     "0700.HK",
+     "SAP.DE",
+     "JNJ",
+     "9432.T",
+     "HD",
+     "CMCSA",
+     "WFC",
+     "HSBA.L"
+    ]
+   },
+   {
+    "compra": "2008-10-03",
+    "venda": "2008-11-03",
+    "empreses": 95,
+    "top10": -0.10217199312617146,
+    "mitjana": -0.11363518792749472,
+    "tickers": [
+     "RMS.PA",
+     "HSBA.L",
+     "WFC",
+     "JPM",
+     "PG",
+     "ABT",
+     "ITX.MC",
+     "BAC",
+     "BRK-B",
+     "AZN.L"
+    ]
+   },
+   {
+    "compra": "2008-11-03",
+    "venda": "2008-12-02",
+    "empreses": 95,
+    "top10": -0.08990182365213881,
+    "mitjana": -0.10530060001865424,
+    "tickers": [
+     "AZN.L",
+     "RMS.PA",
+     "0700.HK",
+     "WFC",
+     "MCD",
+     "NOVN.SW",
+     "WMT",
+     "SAN.PA",
+     "PG",
+     "NOVO-B.CO"
+    ]
+   },
+   {
+    "compra": "2008-12-02",
+    "venda": "2009-01-02",
+    "empreses": 95,
+    "top10": 0.09478637994988462,
+    "mitjana": 0.10532151922317658,
+    "tickers": [
+     "TEF.MC",
+     "ACS.MC",
+     "VZ",
+     "NOVO-B.CO",
+     "9984.T",
+     "RMS.PA",
+     "AZN.L",
+     "MCD",
+     "ITX.MC",
+     "DTE.DE"
+    ]
+   },
+   {
+    "compra": "2009-01-02",
+    "venda": "2009-02-02",
+    "empreses": 97,
+    "top10": -0.08004622193319808,
+    "mitjana": -0.10037971860326642,
+    "tickers": [
+     "AZN.L",
+     "ITX.MC",
+     "ELE.MC",
+     "UNH",
+     "ULVR.L",
+     "9984.T",
+     "MRK",
+     "ACS.MC",
+     "ACN",
+     "MCD"
+    ]
+   },
+   {
+    "compra": "2009-02-02",
+    "venda": "2009-03-03",
+    "empreses": 97,
+    "top10": -0.1316377298165016,
+    "mitjana": -0.11712092988927232,
+    "tickers": [
+     "ITX.MC",
+     "UNH",
+     "NOVO-B.CO",
+     "ABT",
+     "AIR.PA",
+     "NEE",
+     "SAP.DE",
+     "ASML.AS",
+     "AMZN",
+     "IBM"
+    ]
+   },
+   {
+    "compra": "2009-03-03",
+    "venda": "2009-04-01",
+    "empreses": 97,
+    "top10": 0.07255995244996223,
+    "mitjana": 0.16240041464235327,
+    "tickers": [
+     "6861.T",
+     "2330.TW",
+     "ITX.MC",
+     "TEF.MC",
+     "ACS.MC",
+     "9432.T",
+     "NOVO-B.CO",
+     "AMZN",
+     "V",
+     "7203.T"
+    ]
+   },
+   {
+    "compra": "2009-04-01",
+    "venda": "2009-05-01",
+    "empreses": 97,
+    "top10": 0.1082108232300342,
+    "mitjana": 0.11178356900286679,
+    "tickers": [
+     "HD",
+     "ITX.MC",
+     "0700.HK",
+     "005930.KS",
+     "LIN",
+     "AMZN",
+     "000660.KS",
+     "2330.TW",
+     "ACS.MC",
+     "RMS.PA"
+    ]
+   },
+   {
+    "compra": "2009-05-01",
+    "venda": "2009-06-02",
+    "empreses": 97,
+    "top10": 0.039115502897685415,
+    "mitjana": 0.06875174579984918,
+    "tickers": [
+     "ACS.MC",
+     "0700.HK",
+     "AMZN",
+     "ATCO-A.ST",
+     "ASML.AS",
+     "2330.TW",
+     "NVDA",
+     "V",
+     "ITX.MC",
+     "CRM"
+    ]
+   },
+   {
+    "compra": "2009-06-02",
+    "venda": "2009-07-01",
+    "empreses": 97,
+    "top10": -0.045585613373043635,
+    "mitjana": -0.012982333676938402,
+    "tickers": [
+     "AMD",
+     "AAPL",
+     "0700.HK",
+     "2330.TW",
+     "AMZN",
+     "ATCO-A.ST",
+     "6861.T",
+     "NKE",
+     "RIO.L",
+     "GOOGL"
+    ]
+   },
+   {
+    "compra": "2009-07-01",
+    "venda": "2009-07-30",
+    "empreses": 97,
+    "top10": 0.12308411651677012,
+    "mitjana": 0.07646982697913761,
+    "tickers": [
+     "CABK.MC",
+     "AAPL",
+     "ORCL",
+     "9984.T",
+     "0700.HK",
+     "NVDA",
+     "ASML.AS",
+     "005930.KS",
+     "TXN",
+     "BBVA.MC"
+    ]
+   },
+   {
+    "compra": "2009-07-30",
+    "venda": "2009-08-28",
+    "empreses": 97,
+    "top10": 0.08330738678577775,
+    "mitjana": 0.05362347695414741,
+    "tickers": [
+     "000660.KS",
+     "NVDA",
+     "9984.T",
+     "BBVA.MC",
+     "0700.HK",
+     "ADBE",
+     "CRM",
+     "TXN",
+     "AAPL",
+     "CSCO"
+    ]
+   },
+   {
+    "compra": "2009-08-28",
+    "venda": "2009-09-28",
+    "empreses": 97,
+    "top10": 0.04505153809062351,
+    "mitjana": 0.034774542942201496,
+    "tickers": [
+     "CRM",
+     "VOLV-B.ST",
+     "INGA.AS",
+     "000660.KS",
+     "UCG.MI",
+     "005930.KS",
+     "BBVA.MC",
+     "BAC",
+     "ATCO-A.ST",
+     "AMD"
+    ]
+   },
+   {
+    "compra": "2009-09-28",
+    "venda": "2009-10-27",
+    "empreses": 98,
+    "top10": -0.025012229431903232,
+    "mitjana": -0.003195054946160688,
+    "tickers": [
+     "AMD",
+     "AAPL",
+     "FER.MC",
+     "GE",
+     "CAT",
+     "HSBA.L",
+     "VOLV-B.ST",
+     "0700.HK",
+     "INGA.AS",
+     "REP.MC"
+    ]
+   },
+   {
+    "compra": "2009-10-27",
+    "venda": "2009-11-25",
+    "empreses": 98,
+    "top10": 0.05308788944894409,
+    "mitjana": 0.038763867449116515,
+    "tickers": [
+     "CAT",
+     "0700.HK",
+     "AAPL",
+     "VOLV-B.ST",
+     "AMZN",
+     "RIO.L",
+     "BBVA.MC",
+     "ABI.BR",
+     "CRM",
+     "MSFT"
+    ]
+   },
+   {
+    "compra": "2009-11-25",
+    "venda": "2009-12-24",
+    "empreses": 98,
+    "top10": 0.07101247016137388,
+    "mitjana": 0.03547854905591147,
+    "tickers": [
+     "AMD",
+     "RIO.L",
+     "CRM",
+     "MRK",
+     "HSBA.L",
+     "ABI.BR",
+     "BBVA.MC",
+     "DIS",
+     "ATCO-A.ST",
+     "AAPL"
+    ]
+   },
+   {
+    "compra": "2009-12-24",
+    "venda": "2010-01-26",
+    "empreses": 98,
+    "top10": -0.04375133240895247,
+    "mitjana": -0.020941559226903255,
+    "tickers": [
+     "CRM",
+     "NVDA",
+     "ASML.AS",
+     "AMD",
+     "000660.KS",
+     "MA",
+     "MC.PA",
+     "RIO.L",
+     "V",
+     "UNH"
+    ]
+   },
+   {
+    "compra": "2010-01-26",
+    "venda": "2010-02-25",
+    "empreses": 98,
+    "top10": -0.01802054055421003,
+    "mitjana": -0.011241835928509322,
+    "tickers": [
+     "9984.T",
+     "000660.KS",
+     "MRK",
+     "6758.T",
+     "005930.KS",
+     "UNH",
+     "GE",
+     "ABT",
+     "NESN.SW",
+     "6861.T"
+    ]
+   },
+   {
+    "compra": "2010-02-25",
+    "venda": "2010-03-26",
+    "empreses": 98,
+    "top10": 0.09167466635569026,
+    "mitjana": 0.0787525952375369,
+    "tickers": [
+     "BA",
+     "HD",
+     "NESN.SW",
+     "CRM",
+     "ABI.BR",
+     "BRK-B",
+     "RIO.L",
+     "AMD",
+     "NOVO-B.CO",
+     "AIR.PA"
+    ]
+   },
+   {
+    "compra": "2010-03-26",
+    "venda": "2010-04-27",
+    "empreses": 98,
+    "top10": -0.0009047297814408162,
+    "mitjana": -0.0030319896180455845,
+    "tickers": [
+     "6758.T",
+     "ASML.AS",
+     "RIO.L",
+     "NOVO-B.CO",
+     "ITX.MC",
+     "BA",
+     "SIE.DE",
+     "GE",
+     "NKE",
+     "AMD"
+    ]
+   },
+   {
+    "compra": "2010-04-27",
+    "venda": "2010-05-26",
+    "empreses": 98,
+    "top10": -0.10611648611362771,
+    "mitjana": -0.08867909657096734,
+    "tickers": [
+     "CRM",
+     "AMD",
+     "AMZN",
+     "AAPL",
+     "BA",
+     "VOLV-B.ST",
+     "CAT",
+     "V",
+     "HD",
+     "ATCO-A.ST"
+    ]
+   },
+   {
+    "compra": "2010-05-26",
+    "venda": "2010-06-25",
+    "empreses": 99,
+    "top10": 0.0434659556257155,
+    "mitjana": 0.027837292297996422,
+    "tickers": [
+     "AIR.PA",
+     "ABI.BR",
+     "RMS.PA",
+     "CRM",
+     "HD",
+     "MCD",
+     "AAPL",
+     "NESN.SW",
+     "NOVO-B.CO",
+     "DHR"
+    ]
+   },
+   {
+    "compra": "2010-06-25",
+    "venda": "2010-07-26",
+    "empreses": 99,
+    "top10": 0.013116459925105618,
+    "mitjana": 0.040713951212198785,
+    "tickers": [
+     "VOLV-B.ST",
+     "AAPL",
+     "9984.T",
+     "NOVO-B.CO",
+     "OR.PA",
+     "ATCO-A.ST",
+     "MC.PA",
+     "0941.HK",
+     "SAP.DE",
+     "AIR.PA"
+    ]
+   },
+   {
+    "compra": "2010-07-26",
+    "venda": "2010-08-24",
+    "empreses": 99,
+    "top10": -0.0356034683571672,
+    "mitjana": -0.0422184246193804,
+    "tickers": [
+     "CRM",
+     "RMS.PA",
+     "CAT",
+     "ITX.MC",
+     "MC.PA",
+     "CMCSA",
+     "ATCO-A.ST",
+     "AVGO",
+     "AI.PA",
+     "ABI.BR"
+    ]
+   },
+   {
+    "compra": "2010-08-24",
+    "venda": "2010-09-22",
+    "empreses": 99,
+    "top10": 0.04963347951829631,
+    "mitjana": 0.07144960334151036,
+    "tickers": [
+     "CRM",
+     "ITX.MC",
+     "AIR.PA",
+     "MCD",
+     "AZN.L",
+     "RMS.PA",
+     "0941.HK",
+     "NEE",
+     "NOVO-B.CO",
+     "LIN"
+    ]
+   },
+   {
+    "compra": "2010-09-22",
+    "venda": "2010-10-21",
+    "empreses": 99,
+    "top10": 0.0538456102404935,
+    "mitjana": 0.041946923905436646,
+    "tickers": [
+     "CAT",
+     "VOLV-B.ST",
+     "AAPL",
+     "AMZN",
+     "AIR.PA",
+     "MC.PA",
+     "ITX.MC",
+     "AI.PA",
+     "ACS.MC",
+     "RMS.PA"
+    ]
+   },
+   {
+    "compra": "2010-10-21",
+    "venda": "2010-11-19",
+    "empreses": 99,
+    "top10": -0.021025682285551805,
+    "mitjana": 0.010931710540891102,
+    "tickers": [
+     "AAPL",
+     "0700.HK",
+     "ATCO-A.ST",
+     "FER.MC",
+     "RIO.L",
+     "UNH",
+     "ORCL",
+     "RMS.PA",
+     "TEF.MC",
+     "AI.PA"
+    ]
+   },
+   {
+    "compra": "2010-11-19",
+    "venda": "2010-12-20",
+    "empreses": 99,
+    "top10": 0.040279136824195996,
+    "mitjana": 0.026383190914632083,
+    "tickers": [
+     "9984.T",
+     "QCOM",
+     "CAT",
+     "ITX.MC",
+     "ATCO-A.ST",
+     "TXN",
+     "NOVO-B.CO",
+     "MC.PA",
+     "AVGO",
+     "CRM"
+    ]
+   },
+   {
+    "compra": "2010-12-20",
+    "venda": "2011-01-19",
+    "empreses": 99,
+    "top10": -0.0009186980283552804,
+    "mitjana": 0.03943385427366149,
+    "tickers": [
+     "ORCL",
+     "CAT",
+     "AVGO",
+     "NOVO-B.CO",
+     "2330.TW",
+     "ATCO-A.ST",
+     "ASML.AS",
+     "MC.PA",
+     "AMZN",
+     "VZ"
+    ]
+   },
+   {
+    "compra": "2011-01-19",
+    "venda": "2011-02-17",
+    "empreses": 99,
+    "top10": 0.07289656016124704,
+    "mitjana": 0.04242342232690193,
+    "tickers": [
+     "NVDA",
+     "CRM",
+     "REP.MC",
+     "0700.HK",
+     "UNH",
+     "TXN",
+     "QCOM",
+     "AMZN",
+     "AIR.PA",
+     "ASML.AS"
+    ]
+   },
+   {
+    "compra": "2011-02-17",
+    "venda": "2011-03-18",
+    "empreses": 100,
+    "top10": -0.08024912274782628,
+    "mitjana": -0.06532399463702938,
+    "tickers": [
+     "AVGO",
+     "QCOM",
+     "CAT",
+     "ASML.AS",
+     "CMCSA",
+     "AAPL",
+     "NOVO-B.CO",
+     "TXN",
+     "9984.T",
+     "7203.T"
+    ]
+   },
+   {
+    "compra": "2011-03-18",
+    "venda": "2011-04-18",
+    "empreses": 100,
+    "top10": 0.04882408687519933,
+    "mitjana": 0.031206760940876634,
+    "tickers": [
+     "CAT",
+     "000660.KS",
+     "CVX",
+     "GRF.MC",
+     "DHR",
+     "UNH",
+     "PM",
+     "XOM",
+     "FER.MC",
+     "CABK.MC"
+    ]
+   },
+   {
+    "compra": "2011-04-18",
+    "venda": "2011-05-18",
+    "empreses": 101,
+    "top10": 0.0118170278977073,
+    "mitjana": 0.03561981337072611,
+    "tickers": [
+     "000660.KS",
+     "9984.T",
+     "GRF.MC",
+     "ACN",
+     "ORCL",
+     "COST",
+     "MA",
+     "FER.MC",
+     "HD",
+     "SAP.DE"
+    ]
+   },
+   {
+    "compra": "2011-05-18",
+    "venda": "2011-06-17",
+    "empreses": 101,
+    "top10": -0.03807843306787787,
+    "mitjana": -0.04517216714633238,
+    "tickers": [
+     "AVGO",
+     "COST",
+     "TMO",
+     "UNH",
+     "AIR.PA",
+     "0700.HK",
+     "RMS.PA",
+     "INTC",
+     "ACN",
+     "2330.TW"
+    ]
+   },
+   {
+    "compra": "2011-06-17",
+    "venda": "2011-07-18",
+    "empreses": 101,
+    "top10": 0.039240614365088355,
+    "mitjana": 0.009042706151935333,
+    "tickers": [
+     "NTGY.MC",
+     "UNH",
+     "RMS.PA",
+     "MCD",
+     "JNJ",
+     "DTE.DE",
+     "AVGO",
+     "2330.TW",
+     "AIR.PA",
+     "COST"
+    ]
+   },
+   {
+    "compra": "2011-07-18",
+    "venda": "2011-08-16",
+    "empreses": 101,
+    "top10": -0.03477823950325056,
+    "mitjana": -0.06850333537276401,
+    "tickers": [
+     "GRF.MC",
+     "V",
+     "RMS.PA",
+     "MA",
+     "AMZN",
+     "CAT",
+     "AIR.PA",
+     "ACN",
+     "CRM",
+     "CVX"
+    ]
+   },
+   {
+    "compra": "2011-08-16",
+    "venda": "2011-09-14",
+    "empreses": 101,
+    "top10": -0.0006201470550720178,
+    "mitjana": -0.01886780896241166,
+    "tickers": [
+     "MA",
+     "RMS.PA",
+     "MCD",
+     "V",
+     "KO",
+     "ULVR.L",
+     "AAPL",
+     "NTGY.MC",
+     "JNJ",
+     "PM"
+    ]
+   },
+   {
+    "compra": "2011-09-14",
+    "venda": "2011-10-13",
+    "empreses": 102,
+    "top10": -0.01816520419863703,
+    "mitjana": 0.050948247892429445,
+    "tickers": [
+     "AMZN",
+     "0941.HK",
+     "AAPL",
+     "AVGO",
+     "MA",
+     "RMS.PA",
+     "KO",
+     "COST",
+     "UNH",
+     "V"
+    ]
+   },
+   {
+    "compra": "2011-10-13",
+    "venda": "2011-11-11",
+    "empreses": 102,
+    "top10": 0.014932414502717418,
+    "mitjana": 0.022725356467741754,
+    "tickers": [
+     "IBM",
+     "AMZN",
+     "ITX.MC",
+     "V",
+     "NKE",
+     "ROP.SW",
+     "AAPL",
+     "FER.MC",
+     "TSLA",
+     "ABT"
+    ]
+   },
+   {
+    "compra": "2011-11-11",
+    "venda": "2011-12-12",
+    "empreses": 102,
+    "top10": -0.0021963585502913774,
+    "mitjana": -0.016234985515142318,
+    "tickers": [
+     "TSLA",
+     "MA",
+     "MCD",
+     "WMT",
+     "CSCO",
+     "9432.T",
+     "V",
+     "PM",
+     "ABT",
+     "ASML.AS"
+    ]
+   },
+   {
+    "compra": "2011-12-12",
+    "venda": "2012-01-12",
+    "empreses": 102,
+    "top10": 0.013918204940754464,
+    "mitjana": 0.03370445480383857,
+    "tickers": [
+     "005930.KS",
+     "ASML.AS",
+     "IBM",
+     "HD",
+     "INTC",
+     "V",
+     "MA",
+     "GOOGL",
+     "NKE",
+     "MCD"
+    ]
+   },
+   {
+    "compra": "2012-01-12",
+    "venda": "2012-02-10",
+    "empreses": 102,
+    "top10": 0.06238871144191123,
+    "mitjana": 0.05749755056778025,
+    "tickers": [
+     "INTC",
+     "CSCO",
+     "ABI.BR",
+     "AAPL",
+     "ASML.AS",
+     "HD",
+     "ENI.MI",
+     "NOVO-B.CO",
+     "AIR.PA",
+     "BP.L"
+    ]
+   },
+   {
+    "compra": "2012-02-10",
+    "venda": "2012-03-12",
+    "empreses": 102,
+    "top10": 0.04848490316940009,
+    "mitjana": 0.0259275931712982,
+    "tickers": [
+     "V",
+     "NOVO-B.CO",
+     "AAPL",
+     "ASML.AS",
+     "AIR.PA",
+     "CSCO",
+     "ABI.BR",
+     "CAT",
+     "NKE",
+     "DIS"
+    ]
+   },
+   {
+    "compra": "2012-03-12",
+    "venda": "2012-04-11",
+    "empreses": 102,
+    "top10": 0.027453516971998614,
+    "mitjana": -0.020451167304385773,
+    "tickers": [
+     "AIR.PA",
+     "005930.KS",
+     "ABI.BR",
+     "HD",
+     "000660.KS",
+     "ASML.AS",
+     "AAPL",
+     "SAP.DE",
+     "V",
+     "JPM"
+    ]
+   },
+   {
+    "compra": "2012-04-11",
+    "venda": "2012-05-10",
+    "empreses": 102,
+    "top10": -0.006655347730212946,
+    "mitjana": -0.021675474293002362,
+    "tickers": [
+     "NOVO-B.CO",
+     "005930.KS",
+     "AAPL",
+     "0700.HK",
+     "PM",
+     "UNH",
+     "NEE",
+     "MRK",
+     "1299.HK",
+     "HD"
+    ]
+   },
+   {
+    "compra": "2012-05-10",
+    "venda": "2012-06-11",
+    "empreses": 102,
+    "top10": -0.004986117875169527,
+    "mitjana": -0.029915746955040692,
+    "tickers": [
+     "GRF.MC",
+     "DIS",
+     "ABI.BR",
+     "AMS.MC",
+     "0941.HK",
+     "005930.KS",
+     "KO",
+     "OR.PA",
+     "ABT",
+     "VZ"
+    ]
+   },
+   {
+    "compra": "2012-06-11",
+    "venda": "2012-07-10",
+    "empreses": 102,
+    "top10": 0.06060032000229363,
+    "mitjana": 0.03571447463310872,
+    "tickers": [
+     "DIS",
+     "WMT",
+     "GRF.MC",
+     "HD",
+     "NEE",
+     "ASML.AS",
+     "AAPL",
+     "CMCSA",
+     "VZ",
+     "AMS.MC"
+    ]
+   },
+   {
+    "compra": "2012-07-10",
+    "venda": "2012-08-08",
+    "empreses": 102,
+    "top10": 0.037405367664847214,
+    "mitjana": 0.05192533395554744,
+    "tickers": [
+     "NOVO-B.CO",
+     "ABI.BR",
+     "GRF.MC",
+     "AAPL",
+     "PM",
+     "9984.T",
+     "0941.HK",
+     "WMT",
+     "ABT",
+     "MRK"
+    ]
+   },
+   {
+    "compra": "2012-08-08",
+    "venda": "2012-09-06",
+    "empreses": 102,
+    "top10": 0.030853915788021113,
+    "mitjana": 0.018555449901967815,
+    "tickers": [
+     "ITX.MC",
+     "AMS.MC",
+     "CMCSA",
+     "AIR.PA",
+     "SAN.PA",
+     "9984.T",
+     "OR.PA",
+     "ASML.AS",
+     "AAPL",
+     "V"
+    ]
+   },
+   {
+    "compra": "2012-09-06",
+    "venda": "2012-10-05",
+    "empreses": 102,
+    "top10": 0.01998367841126658,
+    "mitjana": 0.02778070803783148,
+    "tickers": [
+     "ABI.BR",
+     "ITX.MC",
+     "AMS.MC",
+     "AAPL",
+     "AMZN",
+     "HD",
+     "DIS",
+     "WMT",
+     "DTE.DE",
+     "COST"
+    ]
+   },
+   {
+    "compra": "2012-10-05",
+    "venda": "2012-11-05",
+    "empreses": 102,
+    "top10": -0.017593108124943115,
+    "mitjana": -0.013532750885021585,
+    "tickers": [
+     "GRF.MC",
+     "ITX.MC",
+     "AMS.MC",
+     "0700.HK",
+     "CMCSA",
+     "HD",
+     "ACN",
+     "ABI.BR",
+     "GOOGL",
+     "V"
+    ]
+   },
+   {
+    "compra": "2012-11-05",
+    "venda": "2012-12-04",
+    "empreses": 102,
+    "top10": 0.0004799773127485696,
+    "mitjana": 0.011668513654305716,
+    "tickers": [
+     "FER.MC",
+     "ITX.MC",
+     "BBVA.MC",
+     "BAC",
+     "0700.HK",
+     "INGA.AS",
+     "CMCSA",
+     "SAP.DE",
+     "AMS.MC",
+     "1299.HK"
+    ]
+   },
+   {
+    "compra": "2012-12-04",
+    "venda": "2013-01-04",
+    "empreses": 102,
+    "top10": 0.08369095913122124,
+    "mitjana": 0.056403795962307955,
+    "tickers": [
+     "2330.TW",
+     "UCG.MI",
+     "ALV.DE",
+     "6861.T",
+     "SAP.DE",
+     "ITX.MC",
+     "HD",
+     "BBVA.MC",
+     "7203.T",
+     "BAC"
+    ]
+   },
+   {
+    "compra": "2013-01-04",
+    "venda": "2013-02-04",
+    "empreses": 102,
+    "top10": -0.007413813518476087,
+    "mitjana": 0.013374838585873189,
+    "tickers": [
+     "BAC",
+     "FER.MC",
+     "UCG.MI",
+     "ACS.MC",
+     "BBVA.MC",
+     "IBE.MC",
+     "NTGY.MC",
+     "7203.T",
+     "ISP.MI",
+     "8306.T"
+    ]
+   },
+   {
+    "compra": "2013-02-04",
+    "venda": "2013-03-05",
+    "empreses": 102,
+    "top10": 0.013330807237719478,
+    "mitjana": 0.035785175595318776,
+    "tickers": [
+     "8306.T",
+     "UCG.MI",
+     "NTGY.MC",
+     "TSLA",
+     "6861.T",
+     "TMO",
+     "9984.T",
+     "7203.T",
+     "HSBA.L",
+     "HD"
+    ]
+   },
+   {
+    "compra": "2013-03-05",
+    "venda": "2013-04-04",
+    "empreses": 102,
+    "top10": 0.006501635424255825,
+    "mitjana": 0.002530627659897334,
+    "tickers": [
+     "AIR.PA",
+     "FER.MC",
+     "CRM",
+     "ADBE",
+     "GRF.MC",
+     "HD",
+     "1299.HK",
+     "ROP.SW",
+     "6861.T",
+     "005930.KS"
+    ]
+   },
+   {
+    "compra": "2013-04-04",
+    "venda": "2013-05-03",
+    "empreses": 103,
+    "top10": 0.07716590493033164,
+    "mitjana": 0.057420482952174404,
+    "tickers": [
+     "TSLA",
+     "9984.T",
+     "NKE",
+     "OR.PA",
+     "RMS.PA",
+     "ADBE",
+     "TMO",
+     "ROP.SW",
+     "SAN.PA",
+     "ULVR.L"
+    ]
+   },
+   {
+    "compra": "2013-05-03",
+    "venda": "2013-06-04",
+    "empreses": 103,
+    "top10": 0.09486210425006059,
+    "mitjana": 0.024701677513988874,
+    "tickers": [
+     "TSLA",
+     "OR.PA",
+     "2330.TW",
+     "8306.T",
+     "9984.T",
+     "TXN",
+     "7203.T",
+     "9432.T",
+     "BA",
+     "6861.T"
+    ]
+   },
+   {
+    "compra": "2013-06-04",
+    "venda": "2013-07-03",
+    "empreses": 103,
+    "top10": -0.002016209334133756,
+    "mitjana": -0.019976820874040332,
+    "tickers": [
+     "AIR.PA",
+     "TSLA",
+     "BAC",
+     "TMO",
+     "CSCO",
+     "000660.KS",
+     "BA",
+     "JPM",
+     "MSFT",
+     "HD"
+    ]
+   },
+   {
+    "compra": "2013-07-03",
+    "venda": "2013-08-01",
+    "empreses": 103,
+    "top10": 0.026187591976874768,
+    "mitjana": 0.06505339580792326,
+    "tickers": [
+     "9984.T",
+     "6758.T",
+     "TSLA",
+     "ADBE",
+     "8306.T",
+     "7203.T",
+     "V",
+     "NOKIA.HE",
+     "6861.T",
+     "HD"
+    ]
+   },
+   {
+    "compra": "2013-08-01",
+    "venda": "2013-08-30",
+    "empreses": 103,
+    "top10": -0.008963396810506608,
+    "mitjana": -0.02810180212961496,
+    "tickers": [
+     "0700.HK",
+     "TSLA",
+     "AIR.PA",
+     "ACS.MC",
+     "UNH",
+     "AMS.MC",
+     "TMO",
+     "BAC",
+     "TXN",
+     "1299.HK"
+    ]
+   },
+   {
+    "compra": "2013-08-30",
+    "venda": "2013-09-30",
+    "empreses": 103,
+    "top10": 0.0877200252489226,
+    "mitjana": 0.05579187888373301,
+    "tickers": [
+     "TSLA",
+     "META",
+     "DTE.DE",
+     "TTE.PA",
+     "UNH",
+     "NVDA",
+     "INGA.AS",
+     "REP.MC",
+     "AVGO",
+     "BA"
+    ]
+   },
+   {
+    "compra": "2013-09-30",
+    "venda": "2013-10-29",
+    "empreses": 103,
+    "top10": 0.031849278029857486,
+    "mitjana": 0.042196283171179454,
+    "tickers": [
+     "TSLA",
+     "9984.T",
+     "META",
+     "6861.T",
+     "ASML.AS",
+     "BA",
+     "DTE.DE",
+     "CABK.MC",
+     "7203.T",
+     "ADBE"
+    ]
+   },
+   {
+    "compra": "2013-10-29",
+    "venda": "2013-11-27",
+    "empreses": 104,
+    "top10": 0.04374208893586203,
+    "mitjana": 0.017282390661655236,
+    "tickers": [
+     "AMZN",
+     "BA",
+     "INGA.AS",
+     "GOOGL",
+     "MA",
+     "AAPL",
+     "9984.T",
+     "0700.HK",
+     "ABBV",
+     "TMO"
+    ]
+   },
+   {
+    "compra": "2013-11-27",
+    "venda": "2013-12-27",
+    "empreses": 104,
+    "top10": 0.042782858539698175,
+    "mitjana": 0.027706217726130362,
+    "tickers": [
+     "9984.T",
+     "AMZN",
+     "6861.T",
+     "NOKIA.HE",
+     "DTE.DE",
+     "CMCSA",
+     "NKE",
+     "SIE.DE",
+     "BAC",
+     "MA"
+    ]
+   },
+   {
+    "compra": "2013-12-27",
+    "venda": "2014-01-28",
+    "empreses": 104,
+    "top10": -0.01362550500652424,
+    "mitjana": -0.017755381589496785,
+    "tickers": [
+     "AVGO",
+     "META",
+     "AIR.PA",
+     "6861.T",
+     "DTE.DE",
+     "AMS.MC",
+     "ADBE",
+     "MA",
+     "TMO",
+     "AMZN"
+    ]
+   },
+   {
+    "compra": "2014-01-28",
+    "venda": "2014-02-26",
+    "empreses": 104,
+    "top10": 0.10031917486662709,
+    "mitjana": 0.04351475031956355,
+    "tickers": [
+     "TSLA",
+     "ISP.MI",
+     "DTE.DE",
+     "CABK.MC",
+     "AZN.L",
+     "AVGO",
+     "MRK",
+     "AAPL",
+     "ELE.MC",
+     "CAT"
+    ]
+   },
+   {
+    "compra": "2014-02-26",
+    "venda": "2014-03-27",
+    "empreses": 104,
+    "top10": -0.040580774801361554,
+    "mitjana": -0.00443344911524586,
+    "tickers": [
+     "META",
+     "TSLA",
+     "0700.HK",
+     "ADBE",
+     "NVDA",
+     "NOVO-B.CO",
+     "ELE.MC",
+     "DIS",
+     "AVGO",
+     "ISP.MI"
+    ]
+   },
+   {
+    "compra": "2014-03-27",
+    "venda": "2014-04-28",
+    "empreses": 104,
+    "top10": 0.0041308685046189345,
+    "mitjana": 0.008453037004953817,
+    "tickers": [
+     "ELE.MC",
+     "UCG.MI",
+     "NTGY.MC",
+     "MSFT",
+     "ISP.MI",
+     "TXN",
+     "UNH",
+     "QCOM",
+     "JPM",
+     "000660.KS"
+    ]
+   },
+   {
+    "compra": "2014-04-28",
+    "venda": "2014-05-28",
+    "empreses": 104,
+    "top10": 0.04352614345162612,
+    "mitjana": 0.03390393409938494,
+    "tickers": [
+     "AVGO",
+     "ACS.MC",
+     "CAT",
+     "NVDA",
+     "MRK",
+     "TTE.PA",
+     "ELE.MC",
+     "AAPL",
+     "NTGY.MC",
+     "000660.KS"
+    ]
+   },
+   {
+    "compra": "2014-05-28",
+    "venda": "2014-06-26",
+    "empreses": 104,
+    "top10": 0.04385735384685725,
+    "mitjana": 0.01960571381847256,
+    "tickers": [
+     "AVGO",
+     "NTGY.MC",
+     "DIS",
+     "ELE.MC",
+     "AAPL",
+     "2330.TW",
+     "000660.KS",
+     "WFC",
+     "NOKIA.HE",
+     "ACS.MC"
+    ]
+   },
+   {
+    "compra": "2014-06-26",
+    "venda": "2014-07-25",
+    "empreses": 104,
+    "top10": 0.01103842497866594,
+    "mitjana": 0.006847864275499522,
+    "tickers": [
+     "TSLA",
+     "000660.KS",
+     "TTE.PA",
+     "NTGY.MC",
+     "ADBE",
+     "INTC",
+     "META",
+     "NOVO-B.CO",
+     "CAT",
+     "ENI.MI"
+    ]
+   },
+   {
+    "compra": "2014-07-25",
+    "venda": "2014-08-25",
+    "empreses": 104,
+    "top10": 0.007425152166816928,
+    "mitjana": 0.012881823005328495,
+    "tickers": [
+     "META",
+     "INTC",
+     "ATCO-A.ST",
+     "NOKIA.HE",
+     "9432.T",
+     "ELE.MC",
+     "MSFT",
+     "AAPL",
+     "NTGY.MC",
+     "IBE.MC"
+    ]
+   },
+   {
+    "compra": "2014-08-25",
+    "venda": "2014-09-23",
+    "empreses": 104,
+    "top10": 0.02606920753808395,
+    "mitjana": 0.0030393723993214963,
+    "tickers": [
+     "0941.HK",
+     "NOKIA.HE",
+     "AAPL",
+     "HD",
+     "MSFT",
+     "INTC",
+     "AVGO",
+     "9432.T",
+     "DIS",
+     "BRK-B"
+    ]
+   },
+   {
+    "compra": "2014-09-23",
+    "venda": "2014-10-22",
+    "empreses": 104,
+    "top10": -0.03264465100604791,
+    "mitjana": -0.0353497408997168,
+    "tickers": [
+     "NOKIA.HE",
+     "NOVO-B.CO",
+     "ATCO-A.ST",
+     "INGA.AS",
+     "ABBV",
+     "ELE.MC",
+     "ASML.AS",
+     "SAN.PA",
+     "AVGO",
+     "MSFT"
+    ]
+   },
+   {
+    "compra": "2014-10-22",
+    "venda": "2014-11-20",
+    "empreses": 104,
+    "top10": 0.04466621263813166,
+    "mitjana": 0.058253058590453946,
+    "tickers": [
+     "UNH",
+     "META",
+     "NKE",
+     "COST",
+     "HD",
+     "PM",
+     "BRK-B",
+     "PEP",
+     "000660.KS",
+     "AAPL"
+    ]
+   },
+   {
+    "compra": "2014-11-20",
+    "venda": "2014-12-19",
+    "empreses": 104,
+    "top10": 0.023496955038475688,
+    "mitjana": 0.006691595622557404,
+    "tickers": [
+     "6758.T",
+     "6861.T",
+     "AVGO",
+     "7203.T",
+     "ASML.AS",
+     "8306.T",
+     "ABBV",
+     "AAPL",
+     "NOVN.SW",
+     "INTC"
+    ]
+   },
+   {
+    "compra": "2014-12-19",
+    "venda": "2015-01-21",
+    "empreses": 104,
+    "top10": 0.0031681663682577967,
+    "mitjana": 0.008207661155964026,
+    "tickers": [
+     "AVGO",
+     "RMS.PA",
+     "HD",
+     "UNH",
+     "ASML.AS",
+     "META",
+     "BRK-B",
+     "PG",
+     "V",
+     "INTC"
+    ]
+   },
+   {
+    "compra": "2015-01-21",
+    "venda": "2015-02-19",
+    "empreses": 104,
+    "top10": 0.04516008577626089,
+    "mitjana": 0.051163058477955006,
+    "tickers": [
+     "DTE.DE",
+     "ABI.BR",
+     "AVGO",
+     "NOVO-B.CO",
+     "ITX.MC",
+     "FER.MC",
+     "OR.PA",
+     "ASML.AS",
+     "UNH",
+     "7203.T"
+    ]
+   },
+   {
+    "compra": "2015-02-19",
+    "venda": "2015-03-20",
+    "empreses": 104,
+    "top10": 0.05533821231609785,
+    "mitjana": 0.033724057863338,
+    "tickers": [
+     "6758.T",
+     "ISP.MI",
+     "6861.T",
+     "AAPL",
+     "AVGO",
+     "8306.T",
+     "ATCO-A.ST",
+     "HD",
+     "TXN",
+     "CSCO"
+    ]
+   },
+   {
+    "compra": "2015-03-20",
+    "venda": "2015-04-21",
+    "empreses": 104,
+    "top10": -4.19932581156246e-05,
+    "mitjana": 0.00778346526509645,
+    "tickers": [
+     "6861.T",
+     "UNH",
+     "ITX.MC",
+     "NOVO-B.CO",
+     "AIR.PA",
+     "OR.PA",
+     "ATCO-A.ST",
+     "AVGO",
+     "ASML.AS",
+     "7203.T"
+    ]
+   },
+   {
+    "compra": "2015-04-21",
+    "venda": "2015-05-20",
+    "empreses": 104,
+    "top10": -0.0014412738417391656,
+    "mitjana": 0.013279918230782395,
+    "tickers": [
+     "6758.T",
+     "8306.T",
+     "9432.T",
+     "AIR.PA",
+     "ATCO-A.ST",
+     "OR.PA",
+     "1299.HK",
+     "NOVO-B.CO",
+     "RMS.PA",
+     "FER.MC"
+    ]
+   },
+   {
+    "compra": "2015-05-20",
+    "venda": "2015-06-19",
+    "empreses": 104,
+    "top10": -0.04003126463723563,
+    "mitjana": -0.023154464534238188,
+    "tickers": [
+     "ISP.MI",
+     "6758.T",
+     "8306.T",
+     "INGA.AS",
+     "AMS.MC",
+     "ASML.AS",
+     "RMS.PA",
+     "AVGO",
+     "VOLV-B.ST",
+     "OR.PA"
+    ]
+   },
+   {
+    "compra": "2015-06-19",
+    "venda": "2015-07-20",
+    "empreses": 104,
+    "top10": 0.034894971086037306,
+    "mitjana": 0.027818606727645603,
+    "tickers": [
+     "CRM",
+     "AMZN",
+     "UNH",
+     "DIS",
+     "MA",
+     "JPM",
+     "AVGO",
+     "NKE",
+     "TSLA",
+     "ACN"
+    ]
+   },
+   {
+    "compra": "2015-07-20",
+    "venda": "2015-08-18",
+    "empreses": 104,
+    "top10": -0.009086845447205338,
+    "mitjana": -0.02539769012780824,
+    "tickers": [
+     "ISP.MI",
+     "AIR.PA",
+     "INGA.AS",
+     "NOVO-B.CO",
+     "AMZN",
+     "SAN.PA",
+     "DTE.DE",
+     "GOOGL",
+     "FER.MC",
+     "9432.T"
+    ]
+   },
+   {
+    "compra": "2015-08-18",
+    "venda": "2015-09-16",
+    "empreses": 105,
+    "top10": -0.03361353374885484,
+    "mitjana": -0.05098065674790394,
+    "tickers": [
+     "9432.T",
+     "ADBE",
+     "CRM",
+     "GOOGL",
+     "ELE.MC",
+     "ACN",
+     "UNH",
+     "NKE",
+     "HD",
+     "FER.MC"
+    ]
+   },
+   {
+    "compra": "2015-09-16",
+    "venda": "2015-10-15",
+    "empreses": 105,
+    "top10": 0.021661625921422057,
+    "mitjana": 0.025057897023186074,
+    "tickers": [
+     "AMZN",
+     "GOOGL",
+     "AVGO",
+     "META",
+     "TSLA",
+     "ELE.MC",
+     "NVDA",
+     "FER.MC",
+     "NKE",
+     "UNH"
+    ]
+   },
+   {
+    "compra": "2015-10-15",
+    "venda": "2015-11-13",
+    "empreses": 105,
+    "top10": 0.028690641716865695,
+    "mitjana": 0.01768367589819364,
+    "tickers": [
+     "NVDA",
+     "CRM",
+     "ACN",
+     "AMZN",
+     "NKE",
+     "PM",
+     "MSFT",
+     "RMS.PA",
+     "HD",
+     "MCD"
+    ]
+   },
+   {
+    "compra": "2015-11-13",
+    "venda": "2015-12-14",
+    "empreses": 105,
+    "top10": 0.023681555043976198,
+    "mitjana": -0.020911758489943158,
+    "tickers": [
+     "NVDA",
+     "META",
+     "AMZN",
+     "9432.T",
+     "GOOGL",
+     "GRF.MC",
+     "GE",
+     "ADBE",
+     "MCD",
+     "MSFT"
+    ]
+   },
+   {
+    "compra": "2015-12-14",
+    "venda": "2016-01-14",
+    "empreses": 106,
+    "top10": -0.049397185420751485,
+    "mitjana": -0.04149523375610019,
+    "tickers": [
+     "NVDA",
+     "MCD",
+     "INTC",
+     "ADBE",
+     "NOVO-B.CO",
+     "AVGO",
+     "AMD",
+     "GE",
+     "MSFT",
+     "AENA.MC"
+    ]
+   },
+   {
+    "compra": "2016-01-14",
+    "venda": "2016-02-12",
+    "empreses": 106,
+    "top10": -0.036120564431448086,
+    "mitjana": -0.05668365955713976,
+    "tickers": [
+     "NEE",
+     "PM",
+     "9432.T",
+     "NOKIA.HE",
+     "SAP.DE",
+     "ULVR.L",
+     "MCD",
+     "AENA.MC",
+     "KO",
+     "AMS.MC"
+    ]
+   },
+   {
+    "compra": "2016-02-12",
+    "venda": "2016-03-14",
+    "empreses": 106,
+    "top10": 0.046896409636317804,
+    "mitjana": 0.11391607738386124,
+    "tickers": [
+     "NEE",
+     "VZ",
+     "PG",
+     "PM",
+     "2330.TW",
+     "XOM",
+     "9432.T",
+     "JNJ",
+     "KO",
+     "PEP"
+    ]
+   },
+   {
+    "compra": "2016-03-14",
+    "venda": "2016-04-13",
+    "empreses": 107,
+    "top10": 0.05864831069460421,
+    "mitjana": 0.019713336707128444,
+    "tickers": [
+     "AVGO",
+     "AMD",
+     "TMO",
+     "MCD",
+     "PM",
+     "NVDA",
+     "HD",
+     "GE",
+     "TXN",
+     "ACN"
+    ]
+   },
+   {
+    "compra": "2016-04-13",
+    "venda": "2016-05-12",
+    "empreses": 107,
+    "top10": -0.0184527605249158,
+    "mitjana": -0.01289855190021531,
+    "tickers": [
+     "AENA.MC",
+     "ULVR.L",
+     "PM",
+     "MCD",
+     "NVDA",
+     "CVX",
+     "TXN",
+     "AVGO",
+     "KO",
+     "0700.HK"
+    ]
+   },
+   {
+    "compra": "2016-05-12",
+    "venda": "2016-06-13",
+    "empreses": 107,
+    "top10": 0.01791520593021484,
+    "mitjana": 0.009608323519153816,
+    "tickers": [
+     "META",
+     "AMZN",
+     "AMD",
+     "PM",
+     "NEE",
+     "6861.T",
+     "TMO",
+     "ACN",
+     "MCD",
+     "XOM"
+    ]
+   },
+   {
+    "compra": "2016-06-13",
+    "venda": "2016-07-12",
+    "empreses": 107,
+    "top10": 0.05105326287798462,
+    "mitjana": 0.05632270903452758,
+    "tickers": [
+     "0700.HK",
+     "AVGO",
+     "005930.KS",
+     "UNH",
+     "NEE",
+     "TXN",
+     "WMT",
+     "CVX",
+     "PM",
+     "AMD"
+    ]
+   },
+   {
+    "compra": "2016-07-12",
+    "venda": "2016-08-10",
+    "empreses": 107,
+    "top10": 0.028205934845735282,
+    "mitjana": 0.027005017911371183,
+    "tickers": [
+     "RIO.L",
+     "SHEL.L",
+     "ULVR.L",
+     "NVDA",
+     "BP.L",
+     "DHR",
+     "AMZN",
+     "2330.TW",
+     "AMD",
+     "CMCSA"
+    ]
+   },
+   {
+    "compra": "2016-08-10",
+    "venda": "2016-09-08",
+    "empreses": 107,
+    "top10": 0.02028282164510653,
+    "mitjana": 0.014411952542969278,
+    "tickers": [
+     "AVGO",
+     "AZN.L",
+     "TXN",
+     "NVDA",
+     "QCOM",
+     "AMD",
+     "2330.TW",
+     "000660.KS",
+     "005930.KS",
+     "SIE.DE"
+    ]
+   },
+   {
+    "compra": "2016-09-08",
+    "venda": "2016-10-07",
+    "empreses": 107,
+    "top10": 0.0263470189498368,
+    "mitjana": -0.004417875273225456,
+    "tickers": [
+     "0700.HK",
+     "000660.KS",
+     "REP.MC",
+     "2330.TW",
+     "ATCO-A.ST",
+     "NVDA",
+     "HSBA.L",
+     "6758.T",
+     "AENA.MC",
+     "1299.HK"
+    ]
+   },
+   {
+    "compra": "2016-10-07",
+    "venda": "2016-11-07",
+    "empreses": 107,
+    "top10": -0.010556227020118903,
+    "mitjana": -0.008952644374505592,
+    "tickers": [
+     "QCOM",
+     "NVDA",
+     "RIO.L",
+     "005930.KS",
+     "000660.KS",
+     "CAT",
+     "AMZN",
+     "BP.L",
+     "HSBA.L",
+     "6098.T"
+    ]
+   },
+   {
+    "compra": "2016-11-07",
+    "venda": "2016-12-06",
+    "empreses": 107,
+    "top10": 0.06564600232605891,
+    "mitjana": 0.029619374373740293,
+    "tickers": [
+     "CABK.MC",
+     "RIO.L",
+     "INGA.AS",
+     "BAC",
+     "BBVA.MC",
+     "CVX",
+     "BA",
+     "AVGO",
+     "MA",
+     "005930.KS"
+    ]
+   },
+   {
+    "compra": "2016-12-06",
+    "venda": "2017-01-06",
+    "empreses": 107,
+    "top10": 0.049609855531142256,
+    "mitjana": 0.057372926539102025,
+    "tickers": [
+     "000660.KS",
+     "8306.T",
+     "AMD",
+     "005930.KS",
+     "BAC",
+     "UNH",
+     "7203.T",
+     "JPM",
+     "MC.PA",
+     "CAT"
+    ]
+   },
+   {
+    "compra": "2017-01-06",
+    "venda": "2017-02-06",
+    "empreses": 107,
+    "top10": 0.033710454739298235,
+    "mitjana": 0.009516006764143303,
+    "tickers": [
+     "000660.KS",
+     "ISP.MI",
+     "6861.T",
+     "BP.L",
+     "CABK.MC",
+     "6098.T",
+     "AMD",
+     "INGA.AS",
+     "HSBA.L",
+     "9984.T"
+    ]
+   },
+   {
+    "compra": "2017-02-06",
+    "venda": "2017-03-07",
+    "empreses": 107,
+    "top10": 0.002397345559666186,
+    "mitjana": 0.03789262597621441,
+    "tickers": [
+     "NVDA",
+     "AMD",
+     "000660.KS",
+     "CABK.MC",
+     "005930.KS",
+     "AVGO",
+     "VOLV-B.ST",
+     "SIE.DE",
+     "6098.T",
+     "BAC"
+    ]
+   },
+   {
+    "compra": "2017-03-07",
+    "venda": "2017-04-05",
+    "empreses": 107,
+    "top10": 0.023146190649048538,
+    "mitjana": 0.021350946796726458,
+    "tickers": [
+     "BAC",
+     "AIR.PA",
+     "BA",
+     "CABK.MC",
+     "JPM",
+     "6098.T",
+     "005930.KS",
+     "MC.PA",
+     "AVGO",
+     "REP.MC"
+    ]
+   },
+   {
+    "compra": "2017-04-05",
+    "venda": "2017-05-05",
+    "empreses": 107,
+    "top10": 0.027625932187943358,
+    "mitjana": 0.03767658733753884,
+    "tickers": [
+     "TSLA",
+     "AMD",
+     "6098.T",
+     "ASML.AS",
+     "CABK.MC",
+     "SIE.DE",
+     "GRF.MC",
+     "MC.PA",
+     "ATCO-A.ST",
+     "AAPL"
+    ]
+   },
+   {
+    "compra": "2017-05-05",
+    "venda": "2017-06-06",
+    "empreses": 107,
+    "top10": -0.030397253089407727,
+    "mitjana": 0.026963573083465586,
+    "tickers": [
+     "UCG.MI",
+     "CABK.MC",
+     "VOLV-B.ST",
+     "005930.KS",
+     "MC.PA",
+     "ISP.MI",
+     "000660.KS",
+     "BBVA.MC",
+     "GRF.MC",
+     "AIR.PA"
+    ]
+   },
+   {
+    "compra": "2017-06-06",
+    "venda": "2017-07-05",
+    "empreses": 107,
+    "top10": -0.04746657212484549,
+    "mitjana": -0.006343884008176917,
+    "tickers": [
+     "TSLA",
+     "AVGO",
+     "NVDA",
+     "CLNX.MC",
+     "AENA.MC",
+     "NOKIA.HE",
+     "ADBE",
+     "6861.T",
+     "PM",
+     "ULVR.L"
+    ]
+   },
+   {
+    "compra": "2017-07-05",
+    "venda": "2017-08-03",
+    "empreses": 107,
+    "top10": 0.03484656517144922,
+    "mitjana": 0.01695147187995595,
+    "tickers": [
+     "000660.KS",
+     "UCG.MI",
+     "ISP.MI",
+     "ORCL",
+     "BA",
+     "005930.KS",
+     "INGA.AS",
+     "6758.T",
+     "UNH",
+     "CABK.MC"
+    ]
+   },
+   {
+    "compra": "2017-08-03",
+    "venda": "2017-09-01",
+    "empreses": 107,
+    "top10": 0.03029697080670022,
+    "mitjana": 0.007625450834097139,
+    "tickers": [
+     "0700.HK",
+     "1299.HK",
+     "BA",
+     "META",
+     "CABK.MC",
+     "6861.T",
+     "CAT",
+     "NVDA",
+     "AAPL",
+     "AVGO"
+    ]
+   },
+   {
+    "compra": "2017-09-01",
+    "venda": "2017-10-02",
+    "empreses": 107,
+    "top10": 0.04358497996523029,
+    "mitjana": 0.024199819637845742,
+    "tickers": [
+     "6861.T",
+     "NVDA",
+     "ADBE",
+     "6098.T",
+     "NOVO-B.CO",
+     "MCD",
+     "CAT",
+     "AAPL",
+     "ABT",
+     "000660.KS"
+    ]
+   },
+   {
+    "compra": "2017-10-02",
+    "venda": "2017-10-31",
+    "empreses": 107,
+    "top10": 0.03329918924287788,
+    "mitjana": 0.03155955304237084,
+    "tickers": [
+     "000660.KS",
+     "ASML.AS",
+     "VOLV-B.ST",
+     "005930.KS",
+     "UCG.MI",
+     "NVDA",
+     "BA",
+     "AIR.PA",
+     "ABT",
+     "ISP.MI"
+    ]
+   },
+   {
+    "compra": "2017-10-31",
+    "venda": "2017-11-29",
+    "empreses": 107,
+    "top10": 0.0024465720126639833,
+    "mitjana": 0.011164288093545312,
+    "tickers": [
+     "ADBE",
+     "CAT",
+     "NVDA",
+     "VOLV-B.ST",
+     "CLNX.MC",
+     "INTC",
+     "6861.T",
+     "UNH",
+     "AMZN",
+     "6098.T"
+    ]
+   },
+   {
+    "compra": "2017-11-29",
+    "venda": "2017-12-29",
+    "empreses": 107,
+    "top10": 0.0003846439441055782,
+    "mitjana": 0.004205689685003748,
+    "tickers": [
+     "0700.HK",
+     "WMT",
+     "1299.HK",
+     "ABBV",
+     "BA",
+     "QCOM",
+     "AMZN",
+     "6861.T",
+     "AVGO",
+     "MA"
+    ]
+   },
+   {
+    "compra": "2017-12-29",
+    "venda": "2018-01-30",
+    "empreses": 107,
+    "top10": 0.08655069095676081,
+    "mitjana": 0.04518856064603482,
+    "tickers": [
+     "6098.T",
+     "INTC",
+     "CAT",
+     "0700.HK",
+     "TXN",
+     "ABBV",
+     "HD",
+     "BA",
+     "BAC",
+     "ABT"
+    ]
+   },
+   {
+    "compra": "2018-01-30",
+    "venda": "2018-03-01",
+    "empreses": 107,
+    "top10": -0.023240780969639063,
+    "mitjana": -0.048425415708625894,
+    "tickers": [
+     "NVDA",
+     "0700.HK",
+     "ABBV",
+     "INTC",
+     "AMZN",
+     "WMT",
+     "ADBE",
+     "ASML.AS",
+     "UNH",
+     "BA"
+    ]
+   },
+   {
+    "compra": "2018-03-01",
+    "venda": "2018-04-02",
+    "empreses": 107,
+    "top10": -0.028572814841553017,
+    "mitjana": -0.021266272785914492,
+    "tickers": [
+     "INTC",
+     "AIR.PA",
+     "CSCO",
+     "ADBE",
+     "CRM",
+     "BA",
+     "MSFT",
+     "AMZN",
+     "ASML.AS",
+     "MA"
+    ]
+   },
+   {
+    "compra": "2018-04-02",
+    "venda": "2018-05-01",
+    "empreses": 107,
+    "top10": 0.07994765595107459,
+    "mitjana": 0.04775973216173887,
+    "tickers": [
+     "INTC",
+     "NEE",
+     "RMS.PA",
+     "MC.PA",
+     "1299.HK",
+     "NKE",
+     "6098.T",
+     "ADBE",
+     "TTE.PA",
+     "ENI.MI"
+    ]
+   },
+   {
+    "compra": "2018-05-01",
+    "venda": "2018-05-31",
+    "empreses": 107,
+    "top10": 0.022978818498008636,
+    "mitjana": 0.011649174479222906,
+    "tickers": [
+     "V",
+     "AMZN",
+     "TTE.PA",
+     "BP.L",
+     "COST",
+     "UNH",
+     "NKE",
+     "MC.PA",
+     "SHEL.L",
+     "ENI.MI"
+    ]
+   },
+   {
+    "compra": "2018-05-31",
+    "venda": "2018-06-29",
+    "empreses": 107,
+    "top10": -0.014100125782554197,
+    "mitjana": 0.008954185524335485,
+    "tickers": [
+     "ADBE",
+     "INTC",
+     "000660.KS",
+     "BA",
+     "NKE",
+     "6098.T",
+     "AMZN",
+     "NVDA",
+     "MSFT",
+     "AMS.MC"
+    ]
+   },
+   {
+    "compra": "2018-06-29",
+    "venda": "2018-07-30",
+    "empreses": 107,
+    "top10": 0.008742609908627009,
+    "mitjana": 0.03605137306543687,
+    "tickers": [
+     "NTGY.MC",
+     "REP.MC",
+     "6758.T",
+     "COST",
+     "BP.L",
+     "AMZN",
+     "TTE.PA",
+     "OR.PA",
+     "META",
+     "NEE"
+    ]
+   },
+   {
+    "compra": "2018-07-30",
+    "venda": "2018-08-28",
+    "empreses": 107,
+    "top10": 0.0516751667373437,
+    "mitjana": 0.01580213767529334,
+    "tickers": [
+     "AMD",
+     "ASML.AS",
+     "MSFT",
+     "GOOGL",
+     "AIR.PA",
+     "ACS.MC",
+     "AMS.MC",
+     "AZN.L",
+     "AMZN",
+     "TMO"
+    ]
+   },
+   {
+    "compra": "2018-08-28",
+    "venda": "2018-09-26",
+    "empreses": 107,
+    "top10": 0.05386867650225954,
+    "mitjana": 0.01128216245654512,
+    "tickers": [
+     "6098.T",
+     "CRM",
+     "AMD",
+     "AMS.MC",
+     "ADBE",
+     "NVDA",
+     "MA",
+     "NKE",
+     "COST",
+     "AMZN"
+    ]
+   },
+   {
+    "compra": "2018-09-26",
+    "venda": "2018-10-25",
+    "empreses": 107,
+    "top10": -0.12179235803111998,
+    "mitjana": -0.07310148219864307,
+    "tickers": [
+     "9984.T",
+     "6098.T",
+     "CRM",
+     "NKE",
+     "MA",
+     "MSFT",
+     "6758.T",
+     "ABT",
+     "QCOM",
+     "AMS.MC"
+    ]
+   },
+   {
+    "compra": "2018-10-25",
+    "venda": "2018-11-23",
+    "empreses": 107,
+    "top10": 0.033809975075905996,
+    "mitjana": -0.006262226941431762,
+    "tickers": [
+     "AZN.L",
+     "VZ",
+     "NOVN.SW",
+     "MCD",
+     "DTE.DE",
+     "NESN.SW",
+     "KO",
+     "ROP.SW",
+     "PG",
+     "WMT"
+    ]
+   },
+   {
+    "compra": "2018-11-23",
+    "venda": "2018-12-24",
+    "empreses": 107,
+    "top10": -0.02490519667633421,
+    "mitjana": -0.0622657086859329,
+    "tickers": [
+     "VZ",
+     "DTE.DE",
+     "MRK",
+     "ELE.MC",
+     "PG",
+     "MCD",
+     "AZN.L",
+     "KO",
+     "NEE",
+     "IBE.MC"
+    ]
+   },
+   {
+    "compra": "2018-12-24",
+    "venda": "2019-01-24",
+    "empreses": 107,
+    "top10": 0.05401203823185417,
+    "mitjana": 0.0882156985274641,
+    "tickers": [
+     "IBE.MC",
+     "ELE.MC",
+     "AVGO",
+     "NOKIA.HE",
+     "DTE.DE",
+     "NTGY.MC",
+     "AI.PA",
+     "0941.HK",
+     "PG",
+     "1299.HK"
+    ]
+   },
+   {
+    "compra": "2019-01-24",
+    "venda": "2019-02-22",
+    "empreses": 107,
+    "top10": 0.03763149713001037,
+    "mitjana": 0.058655068229382434,
+    "tickers": [
+     "FER.MC",
+     "AVGO",
+     "0941.HK",
+     "ELE.MC",
+     "ROP.SW",
+     "NTGY.MC",
+     "DHR",
+     "IBE.MC",
+     "NKE",
+     "NOKIA.HE"
+    ]
+   },
+   {
+    "compra": "2019-02-22",
+    "venda": "2019-03-25",
+    "empreses": 107,
+    "top10": 0.015065044342432877,
+    "mitjana": 0.012966104395649493,
+    "tickers": [
+     "MRK",
+     "AMD",
+     "NESN.SW",
+     "1299.HK",
+     "AVGO",
+     "BA",
+     "PG",
+     "ABT",
+     "CSCO",
+     "ROP.SW"
+    ]
+   },
+   {
+    "compra": "2019-03-25",
+    "venda": "2019-04-24",
+    "empreses": 108,
+    "top10": 0.019820132136606227,
+    "mitjana": 0.050798774194532874,
+    "tickers": [
+     "AVGO",
+     "AMD",
+     "ELE.MC",
+     "IBE.MC",
+     "DHR",
+     "TMO",
+     "PG",
+     "CSCO",
+     "MRK",
+     "9984.T"
+    ]
+   },
+   {
+    "compra": "2019-04-24",
+    "venda": "2019-05-23",
+    "empreses": 108,
+    "top10": -0.1067587068335218,
+    "mitjana": -0.03194742480715359,
+    "tickers": [
+     "MC.PA",
+     "INTC",
+     "ATCO-A.ST",
+     "AIR.PA",
+     "9984.T",
+     "DIS",
+     "0700.HK",
+     "AVGO",
+     "6861.T",
+     "CSCO"
+    ]
+   },
+   {
+    "compra": "2019-05-23",
+    "venda": "2019-06-24",
+    "empreses": 108,
+    "top10": 0.04742200416335455,
+    "mitjana": 0.043520956558959184,
+    "tickers": [
+     "CLNX.MC",
+     "ADYEN.AS",
+     "MA",
+     "RIO.L",
+     "IBE.MC",
+     "SAP.DE",
+     "NTGY.MC",
+     "LIN",
+     "FER.MC",
+     "CSCO"
+    ]
+   },
+   {
+    "compra": "2019-06-24",
+    "venda": "2019-07-23",
+    "empreses": 108,
+    "top10": -3.602890505074452e-05,
+    "mitjana": 0.027816866106204565,
+    "tickers": [
+     "MC.PA",
+     "MSFT",
+     "ADBE",
+     "CLNX.MC",
+     "DHR",
+     "TMO",
+     "SAP.DE",
+     "DIS",
+     "ATCO-A.ST",
+     "AENA.MC"
+    ]
+   },
+   {
+    "compra": "2019-07-23",
+    "venda": "2019-08-21",
+    "empreses": 109,
+    "top10": -0.028823017574148024,
+    "mitjana": -0.03750366003910508,
+    "tickers": [
+     "ASML.AS",
+     "AIR.PA",
+     "FER.MC",
+     "AMD",
+     "MA",
+     "1299.HK",
+     "META",
+     "ABI.BR",
+     "GRF.MC",
+     "COST"
+    ]
+   },
+   {
+    "compra": "2019-08-21",
+    "venda": "2019-09-19",
+    "empreses": 109,
+    "top10": 0.004310477711225358,
+    "mitjana": 0.03798828686829791,
+    "tickers": [
+     "CLNX.MC",
+     "FER.MC",
+     "IBE.MC",
+     "PG",
+     "NESN.SW",
+     "AAPL",
+     "MA",
+     "NEE",
+     "TXN",
+     "AZN.L"
+    ]
+   },
+   {
+    "compra": "2019-09-19",
+    "venda": "2019-10-18",
+    "empreses": 109,
+    "top10": 0.03266107479857301,
+    "mitjana": 0.004777453722649352,
+    "tickers": [
+     "ASML.AS",
+     "ATCO-A.ST",
+     "6758.T",
+     "QCOM",
+     "AAPL",
+     "JPM",
+     "TXN",
+     "HD",
+     "3690.HK",
+     "ABI.BR"
+    ]
+   },
+   {
+    "compra": "2019-10-18",
+    "venda": "2019-11-18",
+    "empreses": 109,
+    "top10": 0.056472274438148985,
+    "mitjana": 0.045565921204230926,
+    "tickers": [
+     "CLNX.MC",
+     "3690.HK",
+     "2330.TW",
+     "NVDA",
+     "AAPL",
+     "COST",
+     "SAP.DE",
+     "HD",
+     "QCOM",
+     "ISP.MI"
+    ]
+   },
+   {
+    "compra": "2019-11-18",
+    "venda": "2019-12-17",
+    "empreses": 109,
+    "top10": 0.04771054327865232,
+    "mitjana": 0.02698969149299543,
+    "tickers": [
+     "QCOM",
+     "TSLA",
+     "AMD",
+     "6758.T",
+     "AAPL",
+     "ASML.AS",
+     "ABBV",
+     "NOVO-B.CO",
+     "ATCO-A.ST",
+     "MSFT"
+    ]
+   },
+   {
+    "compra": "2019-12-17",
+    "venda": "2020-01-17",
+    "empreses": 109,
+    "top10": 0.09273607377199504,
+    "mitjana": 0.03901750349955511,
+    "tickers": [
+     "TSLA",
+     "2330.TW",
+     "NVDA",
+     "ASML.AS",
+     "ATCO-A.ST",
+     "6758.T",
+     "AMD",
+     "QCOM",
+     "UCG.MI",
+     "AAPL"
+    ]
+   },
+   {
+    "compra": "2020-01-17",
+    "venda": "2020-02-17",
+    "empreses": 109,
+    "top10": 0.07959277099164548,
+    "mitjana": 0.019839386131909272,
+    "tickers": [
+     "3690.HK",
+     "TSLA",
+     "005930.KS",
+     "6758.T",
+     "AAPL",
+     "CLNX.MC",
+     "NOVO-B.CO",
+     "NVDA",
+     "ATCO-A.ST",
+     "000660.KS"
+    ]
+   },
+   {
+    "compra": "2020-02-17",
+    "venda": "2020-03-17",
+    "empreses": 109,
+    "top10": -0.2766943746445857,
+    "mitjana": -0.27069644114345337,
+    "tickers": [
+     "AMD",
+     "NVDA",
+     "TSLA",
+     "ASML.AS",
+     "ABBV",
+     "MSFT",
+     "000660.KS",
+     "GE",
+     "INTC",
+     "ADBE"
+    ]
+   },
+   {
+    "compra": "2020-03-17",
+    "venda": "2020-04-16",
+    "empreses": 109,
+    "top10": 0.11915474739642773,
+    "mitjana": 0.1196884784271919,
+    "tickers": [
+     "COST",
+     "ABBV",
+     "ROP.SW",
+     "ADYEN.AS",
+     "WMT",
+     "JNJ",
+     "NVDA",
+     "AAPL",
+     "TMO",
+     "PG"
+    ]
+   },
+   {
+    "compra": "2020-04-16",
+    "venda": "2020-05-15",
+    "empreses": 109,
+    "top10": 0.030206626554617765,
+    "mitjana": 0.011632999759119906,
+    "tickers": [
+     "AMZN",
+     "TSLA",
+     "AMD",
+     "WMT",
+     "UNH",
+     "AAPL",
+     "NVDA",
+     "MSFT",
+     "CLNX.MC",
+     "TMO"
+    ]
+   },
+   {
+    "compra": "2020-05-15",
+    "venda": "2020-06-16",
+    "empreses": 109,
+    "top10": 0.12155327207802831,
+    "mitjana": 0.12062103058245273,
+    "tickers": [
+     "ADYEN.AS",
+     "NVDA",
+     "CLNX.MC",
+     "3690.HK",
+     "0700.HK",
+     "AZN.L",
+     "AAPL",
+     "ABBV",
+     "TSLA",
+     "ROP.SW"
+    ]
+   },
+   {
+    "compra": "2020-06-16",
+    "venda": "2020-07-15",
+    "empreses": 109,
+    "top10": 0.1407750757074014,
+    "mitjana": 0.04049960588272376,
+    "tickers": [
+     "TSLA",
+     "3690.HK",
+     "AMZN",
+     "AAPL",
+     "ADBE",
+     "NVDA",
+     "MSFT",
+     "DHR",
+     "AMD",
+     "ASML.AS"
+    ]
+   },
+   {
+    "compra": "2020-07-15",
+    "venda": "2020-08-13",
+    "empreses": 109,
+    "top10": 0.040189192398084626,
+    "mitjana": 0.016762824334918786,
+    "tickers": [
+     "3690.HK",
+     "AMZN",
+     "NVDA",
+     "9984.T",
+     "TSLA",
+     "0700.HK",
+     "TMO",
+     "ASML.AS",
+     "SAP.DE",
+     "AAPL"
+    ]
+   },
+   {
+    "compra": "2020-08-13",
+    "venda": "2020-09-11",
+    "empreses": 109,
+    "top10": 0.013446481364553264,
+    "mitjana": -0.005194537032867596,
+    "tickers": [
+     "3690.HK",
+     "AAPL",
+     "AMD",
+     "QCOM",
+     "META",
+     "NOKIA.HE",
+     "NVDA",
+     "SIE.DE",
+     "TSLA",
+     "2330.TW"
+    ]
+   },
+   {
+    "compra": "2020-09-11",
+    "venda": "2020-10-12",
+    "empreses": 109,
+    "top10": 0.051492439504247735,
+    "mitjana": 0.029329888861209765,
+    "tickers": [
+     "AVGO",
+     "CAT",
+     "VOLV-B.ST",
+     "NKE",
+     "CRM",
+     "2330.TW",
+     "005930.KS",
+     "ULVR.L",
+     "MCD",
+     "6098.T"
+    ]
+   },
+   {
+    "compra": "2020-10-12",
+    "venda": "2020-11-10",
+    "empreses": 110,
+    "top10": -0.021393171101514796,
+    "mitjana": 0.037644614747472833,
+    "tickers": [
+     "3690.HK",
+     "9984.T",
+     "NVDA",
+     "QCOM",
+     "9988.HK",
+     "ADYEN.AS",
+     "CRM",
+     "DHR",
+     "TMO",
+     "TXN"
+    ]
+   },
+   {
+    "compra": "2020-11-10",
+    "venda": "2020-12-09",
+    "empreses": 110,
+    "top10": 0.026308888142309673,
+    "mitjana": 0.05215904575979177,
+    "tickers": [
+     "3690.HK",
+     "QCOM",
+     "VOLV-B.ST",
+     "0700.HK",
+     "GOOGL",
+     "6758.T",
+     "NVDA",
+     "CAT",
+     "MC.PA",
+     "SIE.DE"
+    ]
+   },
+   {
+    "compra": "2020-12-09",
+    "venda": "2021-01-11",
+    "empreses": 110,
+    "top10": 0.09286112705462249,
+    "mitjana": 0.0340602348110429,
+    "tickers": [
+     "TSLA",
+     "AMD",
+     "BA",
+     "ADYEN.AS",
+     "QCOM",
+     "000660.KS",
+     "BBVA.MC",
+     "2330.TW",
+     "005930.KS",
+     "AVGO"
+    ]
+   },
+   {
+    "compra": "2021-01-11",
+    "venda": "2021-02-09",
+    "empreses": 110,
+    "top10": -0.010644077177079636,
+    "mitjana": 0.01684188942819923,
+    "tickers": [
+     "TSLA",
+     "000660.KS",
+     "005930.KS",
+     "JPM",
+     "RIO.L",
+     "2330.TW",
+     "CAT",
+     "BAC",
+     "VOLV-B.ST",
+     "QCOM"
+    ]
+   },
+   {
+    "compra": "2021-02-09",
+    "venda": "2021-03-11",
+    "empreses": 110,
+    "top10": 0.01588931067019862,
+    "mitjana": 0.02744221059500438,
+    "tickers": [
+     "3690.HK",
+     "6758.T",
+     "DIS",
+     "9984.T",
+     "GOOGL",
+     "GE",
+     "SIE.DE",
+     "0700.HK",
+     "XOM",
+     "ADYEN.AS"
+    ]
+   },
+   {
+    "compra": "2021-03-11",
+    "venda": "2021-04-12",
+    "empreses": 110,
+    "top10": -0.01351471552576966,
+    "mitjana": 0.0268962683128732,
+    "tickers": [
+     "GE",
+     "XOM",
+     "INGA.AS",
+     "WFC",
+     "CVX",
+     "BA",
+     "VOLV-B.ST",
+     "REP.MC",
+     "SHEL.L",
+     "BAC"
+    ]
+   },
+   {
+    "compra": "2021-04-12",
+    "venda": "2021-05-11",
+    "empreses": 110,
+    "top10": -0.038972300562369666,
+    "mitjana": 0.01031400962136801,
+    "tickers": [
+     "ASML.AS",
+     "GOOGL",
+     "6758.T",
+     "TXN",
+     "GE",
+     "INTC",
+     "BAC",
+     "000660.KS",
+     "ATCO-A.ST",
+     "WFC"
+    ]
+   },
+   {
+    "compra": "2021-05-11",
+    "venda": "2021-06-10",
+    "empreses": 110,
+    "top10": 0.0026039151486247913,
+    "mitjana": 0.032070232933649585,
+    "tickers": [
+     "XOM",
+     "BAC",
+     "WFC",
+     "INGA.AS",
+     "CABK.MC",
+     "JPM",
+     "CAT",
+     "RIO.L",
+     "ITX.MC",
+     "REP.MC"
+    ]
+   },
+   {
+    "compra": "2021-06-10",
+    "venda": "2021-07-09",
+    "empreses": 110,
+    "top10": 0.027035575623335008,
+    "mitjana": 0.008663620162377319,
+    "tickers": [
+     "ASML.AS",
+     "NVDA",
+     "7203.T",
+     "6098.T",
+     "NOKIA.HE",
+     "AIR.PA",
+     "ORCL",
+     "XOM",
+     "RMS.PA",
+     "GOOGL"
+    ]
+   },
+   {
+    "compra": "2021-07-09",
+    "venda": "2021-08-09",
+    "empreses": 110,
+    "top10": 0.070650476431391,
+    "mitjana": 0.015407620338132833,
+    "tickers": [
+     "ORCL",
+     "GOOGL",
+     "NOKIA.HE",
+     "NVDA",
+     "MSFT",
+     "DHR",
+     "ADBE",
+     "NKE",
+     "ACN",
+     "NOVO-B.CO"
+    ]
+   },
+   {
+    "compra": "2021-08-09",
+    "venda": "2021-09-07",
+    "empreses": 110,
+    "top10": -0.0013818727643441276,
+    "mitjana": 0.013902501491063913,
+    "tickers": [
+     "AMD",
+     "ASML.AS",
+     "BBVA.MC",
+     "WFC",
+     "NOVO-B.CO",
+     "NOKIA.HE",
+     "NVDA",
+     "MC.PA",
+     "RMS.PA",
+     "AIR.PA"
+    ]
+   },
+   {
+    "compra": "2021-09-07",
+    "venda": "2021-10-06",
+    "empreses": 110,
+    "top10": -0.09145962242541486,
+    "mitjana": -0.022688308089796633,
+    "tickers": [
+     "NVDA",
+     "6098.T",
+     "ASML.AS",
+     "META",
+     "6861.T",
+     "GOOGL",
+     "ADBE",
+     "AAPL",
+     "ACN",
+     "DHR"
+    ]
+   },
+   {
+    "compra": "2021-10-06",
+    "venda": "2021-11-04",
+    "empreses": 110,
+    "top10": 0.028376511734646403,
+    "mitjana": 0.0683051149441312,
+    "tickers": [
+     "UCG.MI",
+     "INGA.AS",
+     "ENI.MI",
+     "SHEL.L",
+     "TTE.PA",
+     "BAC",
+     "REP.MC",
+     "BP.L",
+     "XOM",
+     "AZN.L"
+    ]
+   },
+   {
+    "compra": "2021-11-04",
+    "venda": "2021-12-03",
+    "empreses": 110,
+    "top10": -0.035141965650261085,
+    "mitjana": -0.036794637622094686,
+    "tickers": [
+     "NVDA",
+     "TSLA",
+     "AMD",
+     "6098.T",
+     "NOVO-B.CO",
+     "MSFT",
+     "RMS.PA",
+     "6758.T",
+     "BBVA.MC",
+     "COST"
+    ]
+   }
+  ]
+ },
+ "6 mesos": {
+  "senyals": {
+   "tecnic": {
+    "0.005": {
+     "n": 49,
+     "mitjana": 0.0277326841257221,
+     "guanyats": 30,
+     "min": -0.009443937616781757,
+     "max": 0.06490930586822596
+    },
+    "0.01": {
+     "n": 49,
+     "mitjana": 0.022732684125722102,
+     "guanyats": 29,
+     "min": -0.014443937616781748,
+     "max": 0.05990930586822595
+    }
+   },
+   "momentum": {
+    "0.005": {
+     "n": 49,
+     "mitjana": 0.01904411417364778,
+     "guanyats": 26,
+     "min": -0.01205001775094917,
+     "max": 0.05013824609824473
+    },
+    "0.01": {
+     "n": 49,
+     "mitjana": 0.014044114173647784,
+     "guanyats": 25,
+     "min": -0.017050017750949168,
+     "max": 0.04513824609824474
+    }
+   },
+   "tendencia": {
+    "0.005": {
+     "n": 49,
+     "mitjana": 0.04080817180034556,
+     "guanyats": 29,
+     "min": 0.0021478882735741014,
+     "max": 0.07946845532711702
+    },
+    "0.01": {
+     "n": 49,
+     "mitjana": 0.03580817180034556,
+     "guanyats": 29,
+     "min": -0.002852111726425896,
+     "max": 0.07446845532711702
+    }
+   }
+  },
+  "periodes": [
+   {
+    "compra": "1997-08-25",
+    "venda": "1998-02-25",
+    "empreses": 50,
+    "top10": 0.034884818148083266,
+    "mitjana": 0.13223604473914738,
+    "tickers": [
+     "ORCL",
+     "CAT",
+     "IBM",
+     "CMCSA",
+     "INTC",
+     "ISP.MI",
+     "BP.L",
+     "AMD",
+     "JPM",
+     "CVX"
+    ]
+   },
+   {
+    "compra": "1998-02-25",
+    "venda": "1998-08-25",
+    "empreses": 51,
+    "top10": 0.10401330500093327,
+    "mitjana": 0.04985873209059085,
+    "tickers": [
+     "COST",
+     "MRK",
+     "WMT",
+     "ALV.DE",
+     "DIS",
+     "HD",
+     "CMCSA",
+     "DHR",
+     "WFC",
+     "AZN.L"
+    ]
+   },
+   {
+    "compra": "1998-08-25",
+    "venda": "1999-02-25",
+    "empreses": 53,
+    "top10": 0.3983422922684098,
+    "mitjana": 0.2055585872485587,
+    "tickers": [
+     "AMZN",
+     "AAPL",
+     "WMT",
+     "CSCO",
+     "MSFT",
+     "CMCSA",
+     "IBM",
+     "ABT",
+     "MRK",
+     "JNJ"
+    ]
+   },
+   {
+    "compra": "1999-02-25",
+    "venda": "1999-08-25",
+    "empreses": 54,
+    "top10": 0.4734353352338682,
+    "mitjana": 0.2476756954186382,
+    "tickers": [
+     "CMCSA",
+     "TXN",
+     "DTE.DE",
+     "QCOM",
+     "COST",
+     "HD",
+     "NKE",
+     "MCD",
+     "MRK",
+     "ORCL"
+    ]
+   },
+   {
+    "compra": "1999-08-25",
+    "venda": "2000-02-24",
+    "empreses": 54,
+    "top10": 0.6770835075994555,
+    "mitjana": 0.1424732172321257,
+    "tickers": [
+     "QCOM",
+     "ADBE",
+     "TXN",
+     "AAPL",
+     "INTC",
+     "SHEL.L",
+     "JNJ",
+     "SIE.DE",
+     "CSCO",
+     "LIN"
+    ]
+   },
+   {
+    "compra": "2000-02-24",
+    "venda": "2000-08-23",
+    "empreses": 57,
+    "top10": 0.04648995823189267,
+    "mitjana": 0.1834889379496337,
+    "tickers": [
+     "NVDA",
+     "ORCL",
+     "ADBE",
+     "TXN",
+     "CSCO",
+     "AAPL",
+     "SIE.DE",
+     "DTE.DE",
+     "SAP.DE",
+     "QCOM"
+    ]
+   },
+   {
+    "compra": "2000-08-23",
+    "venda": "2001-02-20",
+    "empreses": 57,
+    "top10": -0.05289868717803596,
+    "mitjana": -0.049499603931180476,
+    "tickers": [
+     "UNH",
+     "ORCL",
+     "HSBA.L",
+     "NVDA",
+     "ENI.MI",
+     "INTC",
+     "ISP.MI",
+     "NEE",
+     "INGA.AS",
+     "TMO"
+    ]
+   },
+   {
+    "compra": "2001-02-20",
+    "venda": "2001-08-16",
+    "empreses": 78,
+    "top10": -0.056450992550251544,
+    "mitjana": -0.057694325437765176,
+    "tickers": [
+     "ATCO-A.ST",
+     "IBE.MC",
+     "RIO.L",
+     "BRK-B",
+     "TMO",
+     "VOLV-B.ST",
+     "LIN",
+     "ULVR.L",
+     "PG",
+     "BA"
+    ]
+   },
+   {
+    "compra": "2001-08-16",
+    "venda": "2002-02-08",
+    "empreses": 79,
+    "top10": 0.06266127586368023,
+    "mitjana": -0.014573496103814764,
+    "tickers": [
+     "JNJ",
+     "CAT",
+     "RMS.PA",
+     "NTGY.MC",
+     "NVDA",
+     "ABT",
+     "ULVR.L",
+     "UNH",
+     "NKE",
+     "BRK-B"
+    ]
+   },
+   {
+    "compra": "2002-02-08",
+    "venda": "2002-08-05",
+    "empreses": 81,
+    "top10": -0.13989165086439742,
+    "mitjana": -0.2162884845075964,
+    "tickers": [
+     "AAPL",
+     "RIO.L",
+     "PG",
+     "NKE",
+     "UNH",
+     "ATCO-A.ST",
+     "005930.KS",
+     "WMT",
+     "LIN",
+     "ULVR.L"
+    ]
+   },
+   {
+    "compra": "2002-08-05",
+    "venda": "2003-01-28",
+    "empreses": 84,
+    "top10": -0.07796291744615455,
+    "mitjana": 0.006813178756659076,
+    "tickers": [
+     "PG",
+     "ULVR.L",
+     "WFC",
+     "ENI.MI",
+     "NEE",
+     "KO",
+     "BRK-B",
+     "NOVN.SW",
+     "AIR.PA",
+     "JNJ"
+    ]
+   },
+   {
+    "compra": "2003-01-28",
+    "venda": "2003-07-23",
+    "empreses": 85,
+    "top10": 0.3364689180631844,
+    "mitjana": 0.23388998718143106,
+    "tickers": [
+     "IBE.MC",
+     "REP.MC",
+     "AMZN",
+     "9984.T",
+     "ACS.MC",
+     "ORCL",
+     "CMCSA",
+     "TEF.MC",
+     "CSCO",
+     "NTGY.MC"
+    ]
+   },
+   {
+    "compra": "2003-07-23",
+    "venda": "2004-01-15",
+    "empreses": 86,
+    "top10": 0.2654909745361488,
+    "mitjana": 0.17890798465788285,
+    "tickers": [
+     "INTC",
+     "ASML.AS",
+     "9984.T",
+     "AAPL",
+     "ATCO-A.ST",
+     "CAT",
+     "ACN",
+     "VOLV-B.ST",
+     "AIR.PA",
+     "005930.KS"
+    ]
+   },
+   {
+    "compra": "2004-01-15",
+    "venda": "2004-07-09",
+    "empreses": 87,
+    "top10": -0.058479390666424914,
+    "mitjana": 0.022388558899580892,
+    "tickers": [
+     "ASML.AS",
+     "TXN",
+     "QCOM",
+     "CSCO",
+     "0941.HK",
+     "000660.KS",
+     "VOLV-B.ST",
+     "SIE.DE",
+     "005930.KS",
+     "NVDA"
+    ]
+   },
+   {
+    "compra": "2004-07-09",
+    "venda": "2005-01-03",
+    "empreses": 87,
+    "top10": 0.10744806100491659,
+    "mitjana": 0.09604332716554094,
+    "tickers": [
+     "QCOM",
+     "XOM",
+     "REP.MC",
+     "ACN",
+     "ITX.MC",
+     "CVX",
+     "IBE.MC",
+     "ISP.MI",
+     "BA",
+     "NKE"
+    ]
+   },
+   {
+    "compra": "2005-01-03",
+    "venda": "2005-06-28",
+    "empreses": 87,
+    "top10": 0.04058715523688455,
+    "mitjana": 0.055358253471450784,
+    "tickers": [
+     "UCG.MI",
+     "CMCSA",
+     "NOVO-B.CO",
+     "CAT",
+     "UNH",
+     "NKE",
+     "ADBE",
+     "ABT",
+     "BBVA.MC",
+     "ISP.MI"
+    ]
+   },
+   {
+    "compra": "2005-06-28",
+    "venda": "2005-12-21",
+    "empreses": 90,
+    "top10": 0.3177887509766418,
+    "mitjana": 0.20219420324993392,
+    "tickers": [
+     "0700.HK",
+     "2330.TW",
+     "000660.KS",
+     "ATCO-A.ST",
+     "AIR.PA",
+     "0941.HK",
+     "GOOGL",
+     "ACS.MC",
+     "TTE.PA",
+     "NEE"
+    ]
+   },
+   {
+    "compra": "2005-12-21",
+    "venda": "2006-06-20",
+    "empreses": 91,
+    "top10": -0.06468510008142528,
+    "mitjana": 0.005073510216216399,
+    "tickers": [
+     "000660.KS",
+     "9984.T",
+     "ITX.MC",
+     "AMD",
+     "ADBE",
+     "UCG.MI",
+     "GOOGL",
+     "RIO.L",
+     "6861.T",
+     "0941.HK"
+    ]
+   },
+   {
+    "compra": "2006-06-20",
+    "venda": "2006-12-13",
+    "empreses": 91,
+    "top10": 0.27597199996941146,
+    "mitjana": 0.19294577756889028,
+    "tickers": [
+     "AZN.L",
+     "BA",
+     "ITX.MC",
+     "ORCL",
+     "BRK-B",
+     "WMT",
+     "MRK",
+     "0941.HK",
+     "ELE.MC",
+     "DHR"
+    ]
+   },
+   {
+    "compra": "2006-12-13",
+    "venda": "2007-06-15",
+    "empreses": 92,
+    "top10": 0.179029550216605,
+    "mitjana": 0.1167458654070232,
+    "tickers": [
+     "CMCSA",
+     "ITX.MC",
+     "0700.HK",
+     "RMS.PA",
+     "ACS.MC",
+     "MCD",
+     "VOLV-B.ST",
+     "TEF.MC",
+     "CVX",
+     "ELE.MC"
+    ]
+   },
+   {
+    "compra": "2007-06-15",
+    "venda": "2007-12-10",
+    "empreses": 94,
+    "top10": 0.14858250274268386,
+    "mitjana": 0.06809656269495859,
+    "tickers": [
+     "SIE.DE",
+     "GRF.MC",
+     "RIO.L",
+     "NOKIA.HE",
+     "IBE.MC",
+     "CAT",
+     "NVDA",
+     "MCD",
+     "TXN",
+     "MA"
+    ]
+   },
+   {
+    "compra": "2007-12-10",
+    "venda": "2008-06-09",
+    "empreses": 94,
+    "top10": 0.01768499981795074,
+    "mitjana": -0.08227805326780634,
+    "tickers": [
+     "AAPL",
+     "CRM",
+     "RIO.L",
+     "COST",
+     "MA",
+     "0700.HK",
+     "AMZN",
+     "GOOGL",
+     "BRK-B",
+     "NOVO-B.CO"
+    ]
+   },
+   {
+    "compra": "2008-06-09",
+    "venda": "2008-12-02",
+    "empreses": 94,
+    "top10": -0.43726699007378356,
+    "mitjana": -0.3116197474224891,
+    "tickers": [
+     "CRM",
+     "000660.KS",
+     "0700.HK",
+     "WMT",
+     "8306.T",
+     "LIN",
+     "ACN",
+     "MA",
+     "6861.T",
+     "QCOM"
+    ]
+   },
+   {
+    "compra": "2008-12-02",
+    "venda": "2009-06-02",
+    "empreses": 95,
+    "top10": 0.06579381714690777,
+    "mitjana": 0.19844287125745155,
+    "tickers": [
+     "TEF.MC",
+     "ACS.MC",
+     "VZ",
+     "NOVO-B.CO",
+     "9984.T",
+     "RMS.PA",
+     "AZN.L",
+     "MCD",
+     "ITX.MC",
+     "DTE.DE"
+    ]
+   },
+   {
+    "compra": "2009-06-02",
+    "venda": "2009-11-25",
+    "empreses": 97,
+    "top10": 0.3373028710906262,
+    "mitjana": 0.19668095347237485,
+    "tickers": [
+     "AMD",
+     "AAPL",
+     "0700.HK",
+     "2330.TW",
+     "AMZN",
+     "ATCO-A.ST",
+     "6861.T",
+     "NKE",
+     "RIO.L",
+     "GOOGL"
+    ]
+   },
+   {
+    "compra": "2009-11-25",
+    "venda": "2010-05-26",
+    "empreses": 98,
+    "top10": 0.028370561160106778,
+    "mitjana": -0.01942366479354765,
+    "tickers": [
+     "AMD",
+     "RIO.L",
+     "CRM",
+     "MRK",
+     "HSBA.L",
+     "ABI.BR",
+     "BBVA.MC",
+     "DIS",
+     "ATCO-A.ST",
+     "AAPL"
+    ]
+   },
+   {
+    "compra": "2010-05-26",
+    "venda": "2010-11-19",
+    "empreses": 99,
+    "top10": 0.2150805377720384,
+    "mitjana": 0.1524298169912846,
+    "tickers": [
+     "AIR.PA",
+     "ABI.BR",
+     "RMS.PA",
+     "CRM",
+     "HD",
+     "MCD",
+     "AAPL",
+     "NESN.SW",
+     "NOVO-B.CO",
+     "DHR"
+    ]
+   },
+   {
+    "compra": "2010-11-19",
+    "venda": "2011-05-18",
+    "empreses": 99,
+    "top10": 0.12452599062257015,
+    "mitjana": 0.10678616064194336,
+    "tickers": [
+     "9984.T",
+     "QCOM",
+     "CAT",
+     "ITX.MC",
+     "ATCO-A.ST",
+     "TXN",
+     "NOVO-B.CO",
+     "MC.PA",
+     "AVGO",
+     "CRM"
+    ]
+   },
+   {
+    "compra": "2011-05-18",
+    "venda": "2011-11-11",
+    "empreses": 101,
+    "top10": 0.0020187662018980148,
+    "mitjana": -0.0542350264576597,
+    "tickers": [
+     "AVGO",
+     "COST",
+     "TMO",
+     "UNH",
+     "AIR.PA",
+     "0700.HK",
+     "RMS.PA",
+     "INTC",
+     "ACN",
+     "2330.TW"
+    ]
+   },
+   {
+    "compra": "2011-11-11",
+    "venda": "2012-05-10",
+    "empreses": 102,
+    "top10": 0.08157521466501191,
+    "mitjana": 0.06083550904904647,
+    "tickers": [
+     "TSLA",
+     "MA",
+     "MCD",
+     "WMT",
+     "CSCO",
+     "9432.T",
+     "V",
+     "PM",
+     "ABT",
+     "ASML.AS"
+    ]
+   },
+   {
+    "compra": "2012-05-10",
+    "venda": "2012-11-05",
+    "empreses": 102,
+    "top10": 0.12274787780995736,
+    "mitjana": 0.09159381692569009,
+    "tickers": [
+     "GRF.MC",
+     "DIS",
+     "ABI.BR",
+     "AMS.MC",
+     "0941.HK",
+     "005930.KS",
+     "KO",
+     "OR.PA",
+     "ABT",
+     "VZ"
+    ]
+   },
+   {
+    "compra": "2012-11-05",
+    "venda": "2013-05-03",
+    "empreses": 102,
+    "top10": 0.1262091078084609,
+    "mitjana": 0.18850426408779847,
+    "tickers": [
+     "FER.MC",
+     "ITX.MC",
+     "BBVA.MC",
+     "BAC",
+     "0700.HK",
+     "INGA.AS",
+     "CMCSA",
+     "SAP.DE",
+     "AMS.MC",
+     "1299.HK"
+    ]
+   },
+   {
+    "compra": "2013-05-03",
+    "venda": "2013-10-29",
+    "empreses": 103,
+    "top10": 0.35581589154490295,
+    "mitjana": 0.14910556825203575,
+    "tickers": [
+     "TSLA",
+     "OR.PA",
+     "2330.TW",
+     "8306.T",
+     "9984.T",
+     "TXN",
+     "7203.T",
+     "9432.T",
+     "BA",
+     "6861.T"
+    ]
+   },
+   {
+    "compra": "2013-10-29",
+    "venda": "2014-04-28",
+    "empreses": 104,
+    "top10": 0.045176215713237,
+    "mitjana": 0.0730962311524094,
+    "tickers": [
+     "AMZN",
+     "BA",
+     "INGA.AS",
+     "GOOGL",
+     "MA",
+     "AAPL",
+     "9984.T",
+     "0700.HK",
+     "ABBV",
+     "TMO"
+    ]
+   },
+   {
+    "compra": "2014-04-28",
+    "venda": "2014-10-22",
+    "empreses": 104,
+    "top10": 0.06774464876514462,
+    "mitjana": 0.04121095835578577,
+    "tickers": [
+     "AVGO",
+     "ACS.MC",
+     "CAT",
+     "NVDA",
+     "MRK",
+     "TTE.PA",
+     "ELE.MC",
+     "AAPL",
+     "NTGY.MC",
+     "000660.KS"
+    ]
+   },
+   {
+    "compra": "2014-10-22",
+    "venda": "2015-04-21",
+    "empreses": 104,
+    "top10": 0.11950964173901786,
+    "mitjana": 0.17797206293344217,
+    "tickers": [
+     "UNH",
+     "META",
+     "NKE",
+     "COST",
+     "HD",
+     "PM",
+     "BRK-B",
+     "PEP",
+     "000660.KS",
+     "AAPL"
+    ]
+   },
+   {
+    "compra": "2015-04-21",
+    "venda": "2015-10-15",
+    "empreses": 104,
+    "top10": -0.0815139774299549,
+    "mitjana": -0.03610104582298656,
+    "tickers": [
+     "6758.T",
+     "8306.T",
+     "9432.T",
+     "AIR.PA",
+     "ATCO-A.ST",
+     "OR.PA",
+     "1299.HK",
+     "NOVO-B.CO",
+     "RMS.PA",
+     "FER.MC"
+    ]
+   },
+   {
+    "compra": "2015-10-15",
+    "venda": "2016-04-13",
+    "empreses": 105,
+    "top10": 0.11588952542821303,
+    "mitjana": 0.018328417294163065,
+    "tickers": [
+     "NVDA",
+     "CRM",
+     "ACN",
+     "AMZN",
+     "NKE",
+     "PM",
+     "MSFT",
+     "RMS.PA",
+     "HD",
+     "MCD"
+    ]
+   },
+   {
+    "compra": "2016-04-13",
+    "venda": "2016-10-07",
+    "empreses": 107,
+    "top10": 0.1536268907286023,
+    "mitjana": 0.09624772005176117,
+    "tickers": [
+     "AENA.MC",
+     "ULVR.L",
+     "PM",
+     "MCD",
+     "NVDA",
+     "CVX",
+     "TXN",
+     "AVGO",
+     "KO",
+     "0700.HK"
+    ]
+   },
+   {
+    "compra": "2016-10-07",
+    "venda": "2017-04-05",
+    "empreses": 107,
+    "top10": 0.16251506952926892,
+    "mitjana": 0.15379072962437115,
+    "tickers": [
+     "QCOM",
+     "NVDA",
+     "RIO.L",
+     "005930.KS",
+     "000660.KS",
+     "CAT",
+     "AMZN",
+     "BP.L",
+     "HSBA.L",
+     "6098.T"
+    ]
+   },
+   {
+    "compra": "2017-04-05",
+    "venda": "2017-10-02",
+    "empreses": 107,
+    "top10": 0.09058567967334902,
+    "mitjana": 0.11061882378581342,
+    "tickers": [
+     "TSLA",
+     "AMD",
+     "6098.T",
+     "ASML.AS",
+     "CABK.MC",
+     "SIE.DE",
+     "GRF.MC",
+     "MC.PA",
+     "ATCO-A.ST",
+     "AAPL"
+    ]
+   },
+   {
+    "compra": "2017-10-02",
+    "venda": "2018-04-02",
+    "empreses": 107,
+    "top10": 0.07274335210298657,
+    "mitjana": 0.019537840729663723,
+    "tickers": [
+     "000660.KS",
+     "ASML.AS",
+     "VOLV-B.ST",
+     "005930.KS",
+     "UCG.MI",
+     "NVDA",
+     "BA",
+     "AIR.PA",
+     "ABT",
+     "ISP.MI"
+    ]
+   },
+   {
+    "compra": "2018-04-02",
+    "venda": "2018-09-26",
+    "empreses": 107,
+    "top10": 0.19050022512164871,
+    "mitjana": 0.14500512348954253,
+    "tickers": [
+     "INTC",
+     "NEE",
+     "RMS.PA",
+     "MC.PA",
+     "1299.HK",
+     "NKE",
+     "6098.T",
+     "ADBE",
+     "TTE.PA",
+     "ENI.MI"
+    ]
+   },
+   {
+    "compra": "2018-09-26",
+    "venda": "2019-03-25",
+    "empreses": 107,
+    "top10": -0.07473101942257425,
+    "mitjana": 0.0021512255211838622,
+    "tickers": [
+     "9984.T",
+     "6098.T",
+     "CRM",
+     "NKE",
+     "MA",
+     "MSFT",
+     "6758.T",
+     "ABT",
+     "QCOM",
+     "AMS.MC"
+    ]
+   },
+   {
+    "compra": "2019-03-25",
+    "venda": "2019-09-19",
+    "empreses": 108,
+    "top10": 0.07355445681838431,
+    "mitjana": 0.08239132966395239,
+    "tickers": [
+     "AVGO",
+     "AMD",
+     "ELE.MC",
+     "IBE.MC",
+     "DHR",
+     "TMO",
+     "PG",
+     "CSCO",
+     "MRK",
+     "9984.T"
+    ]
+   },
+   {
+    "compra": "2019-09-19",
+    "venda": "2020-03-17",
+    "empreses": 109,
+    "top10": -0.12596115931845614,
+    "mitjana": -0.15936842911975982,
+    "tickers": [
+     "ASML.AS",
+     "ATCO-A.ST",
+     "6758.T",
+     "QCOM",
+     "AAPL",
+     "JPM",
+     "TXN",
+     "HD",
+     "3690.HK",
+     "ABI.BR"
+    ]
+   },
+   {
+    "compra": "2020-03-17",
+    "venda": "2020-09-11",
+    "empreses": 109,
+    "top10": 0.4335493126239318,
+    "mitjana": 0.3528546062402165,
+    "tickers": [
+     "COST",
+     "ABBV",
+     "ROP.SW",
+     "ADYEN.AS",
+     "WMT",
+     "JNJ",
+     "NVDA",
+     "AAPL",
+     "TMO",
+     "PG"
+    ]
+   },
+   {
+    "compra": "2020-09-11",
+    "venda": "2021-03-11",
+    "empreses": 109,
+    "top10": 0.20081274859236126,
+    "mitjana": 0.2182962055549566,
+    "tickers": [
+     "AVGO",
+     "CAT",
+     "VOLV-B.ST",
+     "NKE",
+     "CRM",
+     "2330.TW",
+     "005930.KS",
+     "ULVR.L",
+     "MCD",
+     "6098.T"
+    ]
+   },
+   {
+    "compra": "2021-03-11",
+    "venda": "2021-09-07",
+    "empreses": 110,
+    "top10": -0.006955634713846648,
+    "mitjana": 0.11636598350514434,
+    "tickers": [
+     "GE",
+     "XOM",
+     "INGA.AS",
+     "WFC",
+     "CVX",
+     "BA",
+     "VOLV-B.ST",
+     "REP.MC",
+     "SHEL.L",
+     "BAC"
+    ]
+   }
+  ],
+  "altres_inicis": [
+   0.0277326841257221,
+   0.0291963640356353,
+   0.01942893065893201,
+   0.015714492635983006,
+   0.020077183601303533,
+   0.03319072996865532
+  ]
+ }
+}

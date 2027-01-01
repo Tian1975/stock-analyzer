@@ -67,6 +67,11 @@ data/history/scores/*.json  (propietat del Model 1)
 | ⏳ | `future_returns` | Retorn mitjà N dies després d'un score/checklist concret | Mesos (idealment 6-12) |
 | ⏳ | `accuracy` | Taxa d'encert de la tesi (semàfor verd → manté's positiu?) | Mesos |
 
+**Prova d'encert (gener 2027).** Top 10 contra la mitjana de l'univers:
+model complet (`reports/encert_model.md`) i només senyals tècnics
+(`reports/encert_tecnic.md`). De moment, **no demostrat** en cap cas. Regles
+fixades a `docs/prova_encert.md`.
+
 ## 5. Consumidors actuals
 
 - `scripts/history_metrics_demo.py` — primer client, exploratori,
