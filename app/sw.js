@@ -2,7 +2,7 @@
 // IMPORTANT: data/scores.json mai es serveix des de cache aquí — es vol
 // sempre la versió més fresca (ja ho gestiona app.js amb cache: "no-store").
 
-const CACHE_NAME = "stock-analyzer-shell-v2";
+const CACHE_NAME = "stock-analyzer-shell-v3";
 const SHELL_FILES = ["./", "index.html", "styles.css", "app.js", "manifest.json"];
 
 self.addEventListener("install", (event) => {

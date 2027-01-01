@@ -235,7 +235,7 @@ són els que el sistema vigila activament cada dia.
    entrades al Top10, grans salts de rànquing) per tenir el resum de
    l'univers sencer en 5 segons
 4. Mira "⭐ Favorits" després
-5. Un cop d'ull al "🔥 Top oportunitats"
+5. Un cop d'ull al "Top 10 per puntuació"
 6. Si alguna cosa et crida l'atenció, entra a la fitxa i **llegeix
    la narrativa "🎯 Per què està aquí"** abans de decidir res
 
