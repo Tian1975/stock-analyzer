@@ -15,7 +15,7 @@ US_STOCKS = [
 
 EUROPE_STOCKS = [
     "ASML.AS", "SAP.DE", "MC.PA", "SIE.DE", "TTE.PA", "OR.PA", "SAN.PA", "AIR.PA",
-    "ALV.DE", "DTE.DE", "NESN.SW", "NOVN.SW", "ROG.SW", "RMS.PA", "AI.PA",
+    "ALV.DE", "DTE.DE", "NESN.SW", "NOVN.SW", "ROP.SW", "RMS.PA", "AI.PA",
     "ADYEN.AS", "IBE.MC", "BBVA.MC", "ITX.MC", "REP.MC",
     # Ampliació: Regne Unit, Itàlia, Països Baixos, Suècia, Dinamarca, Bèlgica, Finlàndia
     "SHEL.L", "AZN.L", "HSBA.L", "ULVR.L", "BP.L", "RIO.L",

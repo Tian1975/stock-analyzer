@@ -12,7 +12,7 @@ la resta de l'univers d'aquell dia. Això evita haver de fixar llindars
 arbitraris (ex. "PER < 15 és bo") que varien molt entre sectors i moments.
 
 Subscores (0-100 cadascun):
-- Momentum: retorns 1m/3m/6m + MACD histograma + RSI (millor a la zona 50-70)
+- Momentum: retorns 1m/3m/6m + MACD histograma (en % del preu) + RSI (millor a la zona 50-70)
 - Trend: alineació de mitjanes (close > SMA20 > SMA50 > SMA200) + distància a SMA200
 - Valuation: PER, PEG, Price/Book (percentil invers: més barat = millor)
 - Quality: ROE, marges, deute/equity (invers)
@@ -34,7 +34,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from config import HISTORY_RETENTION_DAYS
+from config import HISTORY_RETENTION_DAYS, SCORE_VERSION
 
 logging.basicConfig(
     level=logging.INFO,
@@ -116,6 +116,11 @@ def build_dataframe(indicators: dict, fundamentals: dict) -> pd.DataFrame:
             trend_distance = 100 * (close - sma200) / sma200
 
         macd_hist = mom["macd"]["histogram"] if mom.get("macd") else None
+        # L'histograma ve en la moneda de cada acció (wons, iens, dòlars...):
+        # per comparar empreses cal expressar-lo en % del preu.
+        macd_hist_pct = None
+        if macd_hist is not None and close:
+            macd_hist_pct = 100 * macd_hist / close
         atr_relative = None
         if vol["atr14"] is not None and close:
             atr_relative = 100 * vol["atr14"] / close
@@ -131,6 +136,7 @@ def build_dataframe(indicators: dict, fundamentals: dict) -> pd.DataFrame:
             "ret_3m": mom["return_pct"].get("3m"),
             "ret_6m": mom["return_pct"].get("6m"),
             "macd_hist": macd_hist,
+            "macd_hist_pct": macd_hist_pct,
             "rsi_raw": mom["rsi14"],
             # Trend
             "trend_alignment": trend_alignment,
@@ -164,7 +170,7 @@ def compute_subscores(df: pd.DataFrame) -> pd.DataFrame:
         [percentile_rank(df["ret_1m"]), percentile_rank(df["ret_3m"]), percentile_rank(df["ret_6m"])],
         axis=1,
     ).mean(axis=1, skipna=True)
-    macd_score = percentile_rank(df["macd_hist"])
+    macd_score = percentile_rank(df["macd_hist_pct"])
     rsi_score = df["rsi_raw"].apply(rsi_shape_score)
     out["momentum"] = pd.concat([ret_score, macd_score, rsi_score], axis=1).mean(axis=1, skipna=True)
 
@@ -279,7 +285,7 @@ def build_checklist(row_sub: pd.Series, row_raw: pd.Series) -> dict:
 
     details = {
         "trend_intact": f"{row_sub.get('trend'):.0f}/100" if pd.notna(row_sub.get("trend")) else "—",
-        "earnings_growing": f"{earnings_growth:+.1f}%" if pd.notna(earnings_growth) else "—",
+        "earnings_growing": f"{earnings_growth * 100:+.1f}%" if pd.notna(earnings_growth) else "—",
         "valuation_attractive": f"{valuation:.0f}/100" if pd.notna(valuation) else "—",
         "quality_solid": f"{quality:.0f}/100" if pd.notna(quality) else "—",
         "risk_controlled": f"{risk:.0f}/100" if pd.notna(risk) else "—",
@@ -824,6 +830,7 @@ def main():
             },
             "risk_label": risk_label(row_sub),
             "confidence_pct": float(confidence.loc[ticker]),
+            "peg_available": bool(pd.notna(row_raw.get("peg_ratio"))),
             "trend_alignment": (
                 int(row_raw.get("trend_alignment"))
                 if pd.notna(row_raw.get("trend_alignment"))
@@ -894,6 +901,7 @@ def main():
     output = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "duration_seconds": round((datetime.now(timezone.utc) - start).total_seconds(), 2),
+        "score_version": SCORE_VERSION,
         "universe_size": len(results),
         "horizon_weights": HORIZON_WEIGHTS,
         "history_retention_days": HISTORY_RETENTION_DAYS,

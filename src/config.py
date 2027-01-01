@@ -12,7 +12,7 @@ VERSION = "1.0.0"
 MIN_SESSIONS = 200  # ~2 anys de sessions bursàtils sol donar ~500, marge ampli però segur
 
 # Llindar mínim d'èxit global perquè el job es consideri fallit de veritat.
-# Un o dos tickers puntuals (ex. ROG.SW sense dades un dia concret) són normals
+# Un o dos tickers puntuals (ex. ROP.SW sense dades un dia concret) són normals
 # i no han de fer caure el workflow. Un percentatge molt baix (com el 0% que
 # vam detectar amb el bug de festius desalineats) SÍ ha de fer-lo fallar.
 MIN_SUCCESS_RATE_PCT = 90.0
@@ -45,4 +45,7 @@ PWA_BASE_URL = "https://tian1975.github.io/stock-analyzer"
 # saber amb quin motor es va generar cada dia d'historial -- sense
 # aquesta marca, un canvi de fórmula futur invalidaria silenciosament
 # les comparacions "abans/despres" del Model 2.
-SCORE_VERSION = "1.0.0"
+#
+# 1.0.0  versió inicial (els snapshots sense "score_version" són d'aquesta)
+# 1.1.0  MACD comparat en % del preu, no en la moneda de cada acció
+SCORE_VERSION = "1.1.0"
