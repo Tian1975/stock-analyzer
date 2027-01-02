@@ -11,8 +11,8 @@ Condicions comprovades:
 - Trencament de tendència (SMA20 < SMA50 < SMA200) en un favorit
 - Caiguda de score (mig termini): 🟡 ≥5 punts, 🔴 ≥10 punts
 - Confiança de dades < 90% en un favorit
-- (Global, no només favorits) Qualsevol ticker entra al Top 10 per primera
-  vegada — descoberta d'oportunitat nova
+- (Global, no només favorits) Qualsevol ticker que entra al Top 10 i el dia
+  anterior no hi era
 
 Ús: python src/alerts.py
 Variables d'entorn esperades (ja disponibles automàticament a GitHub Actions):
@@ -162,12 +162,12 @@ def append_ticker_links(alerts: list) -> list:
 
 
 def check_global_discoveries(today_scores: dict, favorites: set) -> list:
-    """Qualsevol ticker (favorit o no) que entra al Top 10 per primera
-    vegada — útil per descobrir oportunitats que no seguies encara."""
+    """Qualsevol ticker (favorit o no) que entra al Top 10 i el dia
+    anterior no hi era — útil per descobrir oportunitats que no seguies encara."""
     alerts = []
     for ticker, r in today_scores.items():
         if r.get("is_new_top10") and ticker not in favorites:
-            alerts.append(f"🔥 **{ticker}** entra al Top 10 per primera vegada (posició núm. {r['rank_mid_term']}) — no el segueixes encara")
+            alerts.append(f"🔥 **{ticker}** entra al Top 10 (posició núm. {r['rank_mid_term']}) — no el segueixes encara")
     return alerts
 
 

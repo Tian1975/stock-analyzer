@@ -30,7 +30,7 @@ d'alerta, i crear una GitHub Issue si n'hi ha alguna.
 
 ## Condició global (no restringida a favorits)
 
-- **Descoberta**: qualsevol ticker que entra al Top 10 per primera vegada
+- **Descoberta**: qualsevol ticker que entra al Top 10 (el dia anterior no hi era)
   i NO és a `favorites.txt` — per detectar oportunitats que no seguies.
 
 ## Sortida

@@ -42,26 +42,25 @@ Aquest projecte no intenta:
 ## 4. Flux de dades
 
 ```
-Mercats
-  │
-  ├── Yahoo Finance (yfinance)
-  ├── SEC EDGAR (data.sec.gov, gratuït, sense clau)
-  └── (Europe Provider — futur, no implementat)
+Yahoo Finance (yfinance)
           │
           ▼
-   CompositeProvider  (src/edgar/providers.py)
-          │
-          ▼
-   score_adapter      (src/edgar/score_adapter.py)
-          │
-          ▼
-   score.py           (src/score.py)
+   download.py → indicators.py → score.py
           │
           ▼
    scores.json + data/history/scores/*.json
           │
           ▼
    PWA (GitHub Pages)
+
+
+SEC EDGAR (data.sec.gov, gratuït, sense clau)
+          │
+          ▼
+   data/edgar/  (es descarrega cada dia, però el score NO ho fa servir)
+          │
+          ▼
+   scripts/validate_providers.py  (comparació manual Yahoo vs EDGAR+Yahoo)
 ```
 
 Pipeline diari (`daily_download.yml`, dilluns-divendres 20:00 UTC):
@@ -84,14 +83,15 @@ automàtic de la PWA.
 
 ## 6. Fonts de dades i criteris de selecció
 
-| Mètrica | Font | Motiu |
-|---|---|---|
-| `pe_trailing` | EDGAR | EPS GAAP anual, reproduïble |
-| `profit_margin` | EDGAR | `net_income/revenue` GAAP |
-| `revenue_growth`, `earnings_growth` | Yahoo | Yahoo usa base TTM/trimestral; EDGAR FY-a-FY és una magnitud diferent (vegeu `docs/providers.md`) |
-| `peg_ratio`, `price_to_book`, `return_on_equity`, `debt_to_equity`, `beta` | Yahoo | Encara no implementats a EDGAR (Fase 1 només té 5 conceptes primitius) |
+**Tots els preus i fonamentals del score venen de Yahoo**, inclosos
+`pe_trailing` i `profit_margin`. Si Yahoo deixa de donar una mètrica, el
+subscore es calcula amb les altres (el PEG falta des del desembre de
+2026, i la PWA ho avisa).
 
-Detall complet i el cas JNJ (GAAP vs ajustat): `docs/providers.md`.
+EDGAR es descarrega cada dia per a les empreses dels EUA, però **no està
+connectat** a `score.py`. L'adaptador (`src/edgar/score_adapter.py`) només
+el fa servir `scripts/validate_providers.py`. Connectar-lo canviaria les
+puntuacions: cal seguir la secció 8 i apujar `SCORE_VERSION`.
 
 ## 7. Filosofia del score
 

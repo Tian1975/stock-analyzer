@@ -211,7 +211,7 @@ push natives). Aquestes són totes les alertes possibles i què signifiquen:
 | 🟡 **Score cau ≥5 punts** | Deteriorament moderat, "vigila-la" | No cal actuar ja, però para-hi atenció els pròxims dies |
 | 🔴 **Score cau ≥10 punts** | Deteriorament clar, "revisa-la" | Mira l'explicació de la fitxa per entendre per què |
 | ℹ️ **Confiança de dades baixa** | Falten dades fonamentals aquell dia | Alerta tècnica, no de mercat — el score és menys fiable temporalment |
-| 🔥 **Descoberta (Top 10 per primera vegada)** | Una empresa que NO segueixes ha entrat al Top 10 | Curiositat, no obligació — pots mirar-la i decidir si l'afegeixes als teus favorits |
+| 🔥 **Descoberta (entra al Top 10)** | Una empresa que NO segueixes ha entrat al Top 10 | Curiositat, no obligació — pots mirar-la i decidir si l'afegeixes als teus favorits |
 
 Cada alerta, tant si arriba per email/Issue com per notificació push,
 porta un enllaç **"Veure fitxa"** que et porta directament a la fitxa
