@@ -40,6 +40,9 @@ automàticament dins l'Action) i crea una Issue amb l'etiqueta
 `alerta-automatica`. Si tens notificacions de GitHub activades al mòbil
 (app oficial o email), t'arriba com qualsevol altra notificació.
 
+Cada avís nou tanca els anteriors (només els creats pel robot amb aquesta
+etiqueta). Els dies sense alertes, l'últim avís queda obert.
+
 Si no hi ha `GITHUB_TOKEN`/`GITHUB_REPOSITORY` (execució local), només ho
 mostra per consola — útil per provar-ho sense crear issues de veritat.
 

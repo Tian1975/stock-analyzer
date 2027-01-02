@@ -260,6 +260,30 @@ def create_github_issue(title: str, body: str) -> str | None:
         return None
 
 
+def close_previous_issues(new_issue_url: str):
+    """Tanca els avisos automàtics anteriors al que s'acaba de crear. Només
+    toca issues del robot amb l'etiqueta pròpia. Si falla, no atura el job:
+    es tancaran amb l'avís següent."""
+    new_number = int(new_issue_url.rsplit("/", 1)[-1])
+    url = f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/issues"
+    headers = {
+        "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+        "Accept": "application/vnd.github+json",
+    }
+    params = {"state": "open", "labels": "alerta-automatica", "creator": "github-actions[bot]", "per_page": 100}
+    try:
+        resp = requests.get(url, headers=headers, params=params, timeout=30)
+        resp.raise_for_status()
+        previous = [i["number"] for i in resp.json() if i["number"] < new_number and "pull_request" not in i]
+        for number in previous:
+            requests.patch(
+                f"{url}/{number}", headers=headers, json={"state": "closed"}, timeout=30
+            ).raise_for_status()
+        log.info(f"Avisos anteriors tancats: {len(previous)}")
+    except requests.RequestException as e:
+        log.warning(f"No s'han pogut tancar els avisos anteriors: {e}")
+
+
 def main():
     favorites = load_favorites()
     log.info(f"Favorits configurats per alertes: {sorted(favorites) or '(cap)'}")
@@ -293,6 +317,8 @@ def main():
 
     issue_url = create_github_issue(f"📊 Alertes Stock Analyzer — {len(all_alerts)} avisos", body)
     send_web_push(all_alerts, issue_url)
+    if issue_url:
+        close_previous_issues(issue_url)
 
 
 if __name__ == "__main__":
