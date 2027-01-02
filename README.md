@@ -22,32 +22,52 @@ GitHub Pages         app/ + data/scores.json es desplega automàticament
 PWA (instal·lable a l'iPhone)
 ```
 
-## Project status
+## Estat del projecte
 
-- ✅ Download engine (79-80/80 tickers, validat amb dades reals)
-- ✅ Indicators (SMA/EMA/RSI/MACD/ATR/momentum/volatilitat)
-- ✅ Scoring (tècnic + fonamental, 6 subscores, 3 horitzons, deltes dia a dia)
-- ✅ PWA (inici amb favorits, rànquing filtrable, detall amb explicació)
-- ✅ Alertes Fase 1: GitHub Issues (favorits + descoberta global)
-- ✅ Historial 30 dies (evolució de score/rànquing, dies al Top10, sparkline)
-- ⬜ Alertes Fase 2: Web Push natiu a la PWA
+**Acabat i en manteniment** (gener de 2027).
 
-Documentació detallada de cada mòdul: `docs/download.md`, `docs/score.md`.
+- ✅ Descàrrega diària de 110 empreses (EUA, Europa, Espanya i Àsia)
+- ✅ Indicadors tècnics (SMA/EMA/RSI/MACD/ATR/momentum/volatilitat)
+- ✅ Puntuació: 6 subscores, 3 horitzons i canvis dia a dia (motor 1.1.0)
+- ✅ PWA: favorits, rànquing filtrable i fitxa amb explicació
+- ✅ Alertes per GitHub Issues i per notificació push a l'iPhone
+- ✅ Historial diari, conservat 2 anys
+- ✅ Prova d'encert amb regles fixades
+
+> ⚠️ **No està demostrat que el Top 10 superi la mitjana de les empreses.**
+> El rànquing serveix per ordenar informació, no per decidir inversions.
+> Resultats: `reports/encert_model.md` i `reports/encert_tecnic.md`.
+
+**Limitacions conegudes:** Yahoo no dona el PEG des del desembre de 2026 (la
+fitxa ho avisa). Les dades d'EDGAR es descarreguen però no es fan servir a
+la puntuació.
+
+Documentació: `docs/manual_usuari.md` (com fer-la servir), `ARCHITECTURE.md`
+(per què és així), `docs/download.md`, `docs/score.md`, `docs/alerts.md`,
+`docs/web_push.md` i `docs/prova_encert.md`.
 
 ## Estructura del repo
 
 ```
 stock-analyzer/
 ├── .github/workflows/
-│   ├── daily_download.yml    descàrrega + indicadors + scores, cada dia
-│   └── deploy_pages.yml      publica app/ + scores.json a GitHub Pages
+│   ├── daily_download.yml      descàrrega, càlcul i alertes, cada dia
+│   ├── deploy_pages.yml        publica app/ + scores.json a GitHub Pages
+│   └── validate_providers.yml  comparació Yahoo/EDGAR, manual
 ├── src/
-│   ├── universe.py           80 tickers (EUA/Europa/Espanya)
+│   ├── universe.py           110 empreses
 │   ├── config.py             paràmetres centralitzats
 │   ├── download.py           preus + fonamentals
 │   ├── indicators.py         indicadors tècnics
-│   └── score.py               motor de puntuació
+│   ├── score.py              motor de puntuació
+│   ├── alerts.py             alertes (Issues + push)
+│   ├── edgar/                dades de la SEC (no connectades al score)
+│   └── history/              consultes sobre l'historial
 ├── app/                      PWA (HTML/CSS/JS sense frameworks)
+├── config/                   empreses vigilades i subscripcions push
+├── scripts/                  prova d'encert i eines manuals
+├── tests/                    tests (pytest i node --test)
+├── reports/                  resultats de les proves
 ├── data/                     generat automàticament, no editar a mà
 └── docs/                     documentació per mòdul
 ```
